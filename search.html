@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXTALYA - Arama</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/search.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-dark">NEX</span><span class="text-warning">TALYA</span>
+            </a>
+            
+            <div class="search-container mx-auto">
+                <div class="input-group">
+                    <input type="text" class="form-control border-0 bg-light" id="searchInput" placeholder="Ara..." aria-label="Ara">
+                    <button class="btn btn-light border-0" type="button" id="searchButton">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="navbar-nav flex-row">
+                <a class="nav-link p-2 mx-1" href="index.html" title="Anasayfa"><i class="bi bi-house fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="explore.html" title="Keşfet"><i class="bi bi-compass fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="index.html#createPost" title="Post Oluştur"><i class="bi bi-plus-circle fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="index.html#createPost" title="Post Oluştur"><i class="bi bi-plus-circle fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="collections.html" title="Koleksiyonlar"><i class="bi bi-collection fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="saved.html" title="Kaydedilenler"><i class="bi bi-heart fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="profile.html" title="Profil"><i class="bi bi-person-circle fs-5"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-2 col-md-3 sidebar-container">
+                <div class="sidebar bg-white">
+                    <ul class="nav flex-column p-3">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="index.html">
+                                <i class="bi bi-house me-3"></i>Anasayfa
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="explore.html">
+                                <i class="bi bi-compass me-3"></i>Keşfet
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="collections.html">
+                                <i class="bi bi-collection me-3"></i>Koleksiyonlar
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="saved.html">
+                                <i class="bi bi-heart me-3"></i>Kaydedilenler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="profile.html">
+                                <i class="bi bi-person me-3"></i>Profilim
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-7 col-md-6 main-content">
+                <div class="container-fluid p-4">
+                    <!-- Search Header -->
+                    <div class="search-header mb-4">
+                        <h4 class="mb-2 fw-bold">Arama Sonuçları</h4>
+                        <p class="text-muted mb-0" id="searchQuery">""</p>
+                    </div>
+
+                    <!-- Search Tabs -->
+                    <div class="search-tabs-section bg-white sticky-top border-bottom mb-4">
+                        <div class="container-fluid px-0">
+                            <div class="d-flex justify-content-start">
+                                <button class="search-tab active" data-tab="users">
+                                    <i class="bi bi-people me-2"></i>Kullanıcılar
+                                    <span class="badge bg-secondary ms-2" id="usersCount">0</span>
+                                </button>
+                                <button class="search-tab" data-tab="products">
+                                    <i class="bi bi-box me-2"></i>Ürünler
+                                    <span class="badge bg-secondary ms-2" id="productsCount">0</span>
+                                </button>
+                                <button class="search-tab" data-tab="posts">
+                                    <i class="bi bi-file-post me-2"></i>Gönderiler
+                                    <span class="badge bg-secondary ms-2" id="postsCount">0</span>
+                                </button>
+                                <button class="search-tab" data-tab="collections">
+                                    <i class="bi bi-collection me-2"></i>Koleksiyonlar
+                                    <span class="badge bg-secondary ms-2" id="collectionsCount">0</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Search Results -->
+                    <div class="search-results-section">
+                        <!-- Users Results -->
+                        <div id="usersResults" class="search-results">
+                            <div class="row g-4" id="usersGrid">
+                                <!-- User cards will be populated here -->
+                            </div>
+                            <div class="text-center mt-4 d-none" id="loadMoreUsers">
+                                <button class="btn btn-outline-warning btn-load-more">
+                                    Daha Fazla Kullanıcı Göster
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Products Results -->
+                        <div id="productsResults" class="search-results d-none">
+                            <div class="row g-4" id="productsGrid">
+                                <!-- Product cards will be populated here -->
+                            </div>
+                            <div class="text-center mt-4 d-none" id="loadMoreProducts">
+                                <button class="btn btn-outline-warning btn-load-more">
+                                    Daha Fazla Ürün Göster
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Posts Results -->
+                        <div id="postsResults" class="search-results d-none">
+                            <div class="feed-posts" id="postsGrid">
+                                <!-- Post cards will be populated here -->
+                            </div>
+                            <div class="text-center mt-4 d-none" id="loadMorePosts">
+                                <button class="btn btn-outline-warning btn-load-more">
+                                    Daha Fazla Gönderi Göster
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Collections Results -->
+                        <div id="collectionsResults" class="search-results d-none">
+                            <div class="row g-4" id="collectionsGrid">
+                                <!-- Collection cards will be populated here -->
+                            </div>
+                            <div class="text-center mt-4 d-none" id="loadMoreCollections">
+                                <button class="btn btn-outline-warning btn-load-more">
+                                    Daha Fazla Koleksiyon Göster
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- No Results -->
+                        <div class="text-center py-5 d-none" id="noResults">
+                            <div class="mb-4">
+                                <i class="bi bi-search display-1 text-muted"></i>
+                            </div>
+                            <h5 class="text-muted mb-3">Sonuç bulunamadı</h5>
+                            <p class="text-muted">Arama teriminizi değiştirip tekrar deneyin</p>
+                        </div>
+
+                        <!-- Loading State -->
+                        <div class="text-center py-5 d-none" id="searchLoading">
+                            <div class="spinner-border text-warning" role="status">
+                                <span class="visually-hidden">Aranıyor...</span>
+                            </div>
+                            <p class="text-muted mt-3">Aranıyor...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-3 col-md-3 right-sidebar">
+                <div class="container-fluid p-4">
+                    <div class="card suggestion-card">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">Popüler Aramalar</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="popular-search-item mb-2">
+                                <a href="#" class="text-decoration-none text-dark popular-search-link" data-query="iPhone">
+                                    <i class="bi bi-search me-2 text-muted"></i>iPhone
+                                </a>
+                            </div>
+                            <div class="popular-search-item mb-2">
+                                <a href="#" class="text-decoration-none text-dark popular-search-link" data-query="Nike">
+                                    <i class="bi bi-search me-2 text-muted"></i>Nike
+                                </a>
+                            </div>
+                            <div class="popular-search-item mb-2">
+                                <a href="#" class="text-decoration-none text-dark popular-search-link" data-query="MacBook">
+                                    <i class="bi bi-search me-2 text-muted"></i>MacBook
+                                </a>
+                            </div>
+                            <div class="popular-search-item mb-2">
+                                <a href="#" class="text-decoration-none text-dark popular-search-link" data-query="Samsung">
+                                    <i class="bi bi-search me-2 text-muted"></i>Samsung
+                                </a>
+                            </div>
+                            <div class="popular-search-item">
+                                <a href="#" class="text-decoration-none text-dark popular-search-link" data-query="Adidas">
+                                    <i class="bi bi-search me-2 text-muted"></i>Adidas
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card suggestion-card mt-4">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">Arama Filtreleri</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Kategori</label>
+                                <select class="form-select form-select-sm" id="categoryFilter">
+                                    <option value="">Tüm Kategoriler</option>
+                                    <option value="elektronik">Elektronik</option>
+                                    <option value="moda">Moda</option>
+                                    <option value="ev-yasam">Ev & Yaşam</option>
+                                    <option value="spor-outdoor">Spor & Outdoor</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label small fw-bold">Fiyat Aralığı</label>
+                                <select class="form-select form-select-sm" id="priceFilter">
+                                    <option value="">Tüm Fiyatlar</option>
+                                    <option value="0-100">₺0 - ₺100</option>
+                                    <option value="100-500">₺100 - ₺500</option>
+                                    <option value="500-1000">₺500 - ₺1.000</option>
+                                    <option value="1000+">₺1.000+</option>
+                                </select>
+                            </div>
+                            <button class="btn btn-warning btn-sm w-100" id="applyFilters">
+                                Filtreleri Uygula
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="modal fade" id="productDetailModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="productDetailTitle">Ürün Detayı</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img id="productDetailImage" src="" alt="Product" class="img-fluid rounded" style="width: 100%; height: 300px; object-fit: cover;">
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex flex-column h-100">
+                                <div class="mb-3">
+                                    <small class="text-muted" id="productCategory">Kategori</small>
+                                    <p class="text-muted mb-1" id="productBrand">Marka</p>
+                                    <h4 class="text-warning fw-bold mb-0" id="productPrice">₺0</h4>
+                                </div>
+                                
+                                <div class="flex-grow-1">
+                                    <p id="productDetailDescription" class="text-muted mb-3">Ürün açıklaması...</p>
+                                    
+                                    <div class="mb-3">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span id="productFeature1">Özellik 1</span>
+                                        </div>
+                                        <div class="d-flex align-items-center">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span id="productFeature2">Özellik 2</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="d-flex align-items-center justify-content-between mt-auto">
+                                    <div class="d-flex align-items-center">
+                                        <button class="btn btn-link p-0 me-3 interaction-btn like-btn">
+                                            <i class="bi bi-heart me-1"></i><span id="productLikes">0</span>
+                                        </button>
+                                        <button class="btn btn-link p-0 me-3 interaction-btn toggle-product-comments-btn">
+                                            <i class="bi bi-chat me-1"></i><span id="productComments">0</span>
+                                        </button>
+                                    </div>
+                                    <div class="d-flex align-items-center">
+                                        <button class="btn btn-link p-0 me-2 interaction-btn save-btn">
+                                            <i class="bi bi-bookmark"></i>
+                                        </button>
+                                        <button class="btn btn-link p-0 interaction-btn">
+                                            <i class="bi bi-share"></i>
+                                        </button>
+                                        <button class="btn btn-link p-0 ms-2 interaction-btn">
+                                            <i class="bi bi-box-arrow-up-right"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5">
+        <div class="container">
+            <div class="row py-4">
+                <div class="col-12 text-center">
+                    <div class="footer-links mb-3">
+                        <a href="#" class="text-muted me-3 text-decoration-none">Hakkında</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Yardım</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İş Fırsatları</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Gizlilik</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Koşul</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İçerikler</a>
+                        <a href="#" class="text-muted text-decoration-none">Kurallar</a>
+                    </div>
+                    <small class="text-muted">© 2025 Nextalya</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/search.js"></script>
+</body>
+</html>

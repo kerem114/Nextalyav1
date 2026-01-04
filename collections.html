@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXTALYA - Koleksiyonlar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/collections.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-dark">NEX</span><span class="text-warning">TALYA</span>
+            </a>
+            
+            <div class="search-container mx-auto">
+                <div class="input-group">
+                    <input type="text" class="form-control border-0 bg-light" placeholder="Ara..." aria-label="Ara">
+                    <button class="btn btn-light border-0" type="button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="navbar-nav flex-row">
+                <a class="nav-link p-2 mx-1" href="index.html" title="Anasayfa"><i class="bi bi-house fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="explore.html" title="Keşfet"><i class="bi bi-compass fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="index.html#createPost" title="Post Oluştur"><i class="bi bi-plus-circle fs-5"></i></a>
+                <a class="nav-link p-2 mx-1 active" href="collections.html" title="Koleksiyonlar"><i class="bi bi-collection fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="saved.html" title="Kaydedilenler"><i class="bi bi-heart fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="notifications.html" title="Bildirimler"><i class="bi bi-bell fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="profile.html" title="Profil"><i class="bi bi-person-circle fs-5"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-2 col-md-3 sidebar-container">
+                <div class="sidebar bg-white">
+                    <ul class="nav flex-column p-3">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="index.html">
+                                <i class="bi bi-house me-3"></i>Anasayfa
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="explore.html">
+                                <i class="bi bi-compass me-3"></i>Keşfet
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link active sidebar-link" href="collections.html">
+                                <i class="bi bi-collection-fill me-3"></i>Koleksiyonlar
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="saved.html">
+                                <i class="bi bi-heart me-3"></i>Kaydedilenler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="notifications.html">
+                                <i class="bi bi-bell me-3"></i>Bildirimler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="profile.html">
+                                <i class="bi bi-person me-3"></i>Profilim
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-7 col-md-6 main-content">
+                <div class="container-fluid p-4">
+                    <!-- Breadcrumb Navigation -->
+                    <nav aria-label="breadcrumb" class="mb-4">
+                        <ol class="breadcrumb" id="collectionBreadcrumb">
+                            <li class="breadcrumb-item active">Kullanıcılar</li>
+                        </ol>
+                    </nav>
+
+                    <!-- Level 1: Users List -->
+                    <div id="usersListView" class="collection-view">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h4 class="mb-0 fw-bold">Koleksiyon Sahipleri</h4>
+                            <div class="d-flex gap-2">
+                                <select class="form-select form-select-sm" style="width: auto;">
+                                    <option>En Popüler</option>
+                                    <option>En Yeni</option>
+                                    <option>En Çok Koleksiyon</option>
+                                    <option>En Çok Ürün</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <input type="text" class="form-control" placeholder="Kullanıcı ara...">
+                        </div>
+
+                        <div class="row g-4">
+                            <!-- User Card 1 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card user-collection-card">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="60" height="60">
+                                            <div class="flex-grow-1">
+                                                <h6 class="mb-1 fw-bold">abdullah balkıçı</h6>
+                                                <small class="text-muted">@admin</small>
+                                                <div class="d-flex align-items-center mt-2">
+                                                    <span class="badge bg-light text-dark me-2">
+                                                        <i class="bi bi-collection me-1"></i>5 Koleksiyon
+                                                    </span>
+                                                    <span class="badge bg-light text-dark me-2">
+                                                        <i class="bi bi-box me-1"></i>23 Ürün
+                                                    </span>
+                                                    <span class="badge bg-light text-dark">
+                                                        <i class="bi bi-eye me-1"></i>1.2K Görüntüleme
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-outline-danger btn-sm like-user-btn">
+                                                    <i class="bi bi-heart me-1"></i>45
+                                                </button>
+                                                <button class="btn btn-outline-primary btn-sm follow-user-btn">
+                                                    <i class="bi bi-person-plus me-1"></i>Takip Et
+                                                </button>
+                                            </div>
+                                            <button class="btn btn-warning btn-sm view-user-collections-btn" data-user-id="admin" data-user-name="abdullah balkıçı" data-user-avatar="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop">
+                                                İncele
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- User Card 2 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card user-collection-card">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="60" height="60">
+                                            <div class="flex-grow-1">
+                                                <h6 class="mb-1 fw-bold">Sarah Johnson</h6>
+                                                <small class="text-muted">@sarah_tech</small>
+                                                <div class="d-flex align-items-center mt-2">
+                                                    <span class="badge bg-light text-dark me-2">
+                                                        <i class="bi bi-collection me-1"></i>8 Koleksiyon
+                                                    </span>
+                                                    <span class="badge bg-light text-dark me-2">
+                                                        <i class="bi bi-box me-1"></i>45 Ürün
+                                                    </span>
+                                                    <span class="badge bg-light text-dark">
+                                                        <i class="bi bi-eye me-1"></i>2.8K Görüntüleme
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-outline-danger btn-sm like-user-btn">
+                                                    <i class="bi bi-heart me-1"></i>89
+                                                </button>
+                                                <button class="btn btn-primary btn-sm follow-user-btn">
+                                                    <i class="bi bi-person-check me-1"></i>Takip Ediliyor
+                                                </button>
+                                            </div>
+                                            <button class="btn btn-warning btn-sm view-user-collections-btn" data-user-id="sarah_tech" data-user-name="Sarah Johnson" data-user-avatar="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop">
+                                                İncele
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- User Card 3 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card user-collection-card">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="60" height="60">
+                                            <div class="flex-grow-1">
+                                                <h6 class="mb-1 fw-bold">Mehmet Demir</h6>
+                                                <small class="text-muted">@mehmet_home</small>
+                                                <div class="d-flex align-items-center mt-2">
+                                                    <span class="badge bg-light text-dark me-2">
+                                                        <i class="bi bi-collection me-1"></i>3 Koleksiyon
+                                                    </span>
+                                                    <span class="badge bg-light text-dark me-2">
+                                                        <i class="bi bi-box me-1"></i>18 Ürün
+                                                    </span>
+                                                    <span class="badge bg-light text-dark">
+                                                        <i class="bi bi-eye me-1"></i>856 Görüntüleme
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-outline-danger btn-sm like-user-btn">
+                                                    <i class="bi bi-heart me-1"></i>23
+                                                </button>
+                                                <button class="btn btn-outline-primary btn-sm follow-user-btn">
+                                                    <i class="bi bi-person-plus me-1"></i>Takip Et
+                                                </button>
+                                            </div>
+                                            <button class="btn btn-warning btn-sm view-user-collections-btn" data-user-id="mehmet_home" data-user-name="Mehmet Demir" data-user-avatar="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop">
+                                                İncele
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- User Card 4 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card user-collection-card">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-3">
+                                            <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="60" height="60">
+                                            <div class="flex-grow-1">
+                                                <h6 class="mb-1 fw-bold">Ayşe Kaya</h6>
+                                                <small class="text-muted">@ayse_fashion</small>
+                                                <div class="d-flex align-items-center mt-2">
+                                                    <span class="badge bg-light text-dark me-2">
+                                                        <i class="bi bi-collection me-1"></i>12 Koleksiyon
+                                                    </span>
+                                                    <span class="badge bg-light text-dark me-2">
+                                                        <i class="bi bi-box me-1"></i>67 Ürün
+                                                    </span>
+                                                    <span class="badge bg-light text-dark">
+                                                        <i class="bi bi-eye me-1"></i>4.1K Görüntüleme
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-outline-danger btn-sm like-user-btn">
+                                                    <i class="bi bi-heart me-1"></i>156
+                                                </button>
+                                                <button class="btn btn-outline-primary btn-sm follow-user-btn">
+                                                    <i class="bi bi-person-plus me-1"></i>Takip Et
+                                                </button>
+                                            </div>
+                                            <button class="btn btn-warning btn-sm view-user-collections-btn" data-user-id="ayse_fashion" data-user-name="Ayşe Kaya" data-user-avatar="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=80&h=80&fit=crop">
+                                                İncele
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Load More Button -->
+                        <div class="text-center mt-4">
+                            <button class="btn btn-outline-warning btn-load-more">
+                                Daha Fazla Kullanıcı Göster
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Level 2: User Collections -->
+                    <div id="userCollectionsView" class="collection-view d-none">
+                        <!-- User Info Header -->
+                        <div class="user-collections-header mb-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <img id="userCollectionsAvatar" src="" alt="Profile" class="rounded-circle me-3" width="80" height="80">
+                                <div class="flex-grow-1">
+                                    <h4 class="mb-1 fw-bold" id="userCollectionsName"></h4>
+                                    <p class="text-muted mb-2" id="userCollectionsUsername"></p>
+                                    <div class="d-flex align-items-center">
+                                        <span class="badge bg-light text-dark me-2" id="userCollectionsCount">
+                                            <i class="bi bi-collection me-1"></i>0 Koleksiyon
+                                        </span>
+                                        <span class="badge bg-light text-dark me-2" id="userProductsCount">
+                                            <i class="bi bi-box me-1"></i>0 Ürün
+                                        </span>
+                                        <span class="badge bg-light text-dark" id="userViewsCount">
+                                            <i class="bi bi-eye me-1"></i>0 Görüntüleme
+                                        </span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#createCollectionModal">
+                                    <i class="bi bi-plus-circle me-2"></i>Koleksiyon Oluştur
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Collections Grid -->
+                        <div class="row g-4" id="userCollectionsGrid">
+                            <!-- Collection cards will be populated here -->
+                        </div>
+                    </div>
+
+                    <!-- Level 3: Collection Detail -->
+                    <div id="collectionDetailView" class="collection-view d-none">
+                        <!-- Collection Header -->
+                        <div class="collection-detail-header mb-4">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <div>
+                                    <h4 class="mb-1 fw-bold" id="collectionDetailTitle"></h4>
+                                    <p class="text-muted mb-2" id="collectionDetailDescription"></p>
+                                    <div class="d-flex align-items-center">
+                                        <span class="badge bg-light text-dark me-2" id="collectionProductCount">
+                                            <i class="bi bi-box me-1"></i>0 Ürün
+                                        </span>
+                                        <span class="badge bg-light text-dark me-2" id="collectionViewCount">
+                                            <i class="bi bi-eye me-1"></i>0 Görüntüleme
+                                        </span>
+                                        <span class="badge bg-light text-dark" id="collectionLikeCount">
+                                            <i class="bi bi-heart me-1"></i>0 Beğeni
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <button class="btn btn-outline-danger btn-sm">
+                                        <i class="bi bi-heart me-1"></i>Beğen
+                                    </button>
+                                    <button class="btn btn-outline-primary btn-sm">
+                                        <i class="bi bi-share me-1"></i>Paylaş
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Collection Products -->
+                        <div class="row g-4" id="collectionProductsGrid">
+                            <!-- Product cards will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-3 col-md-3 right-sidebar">
+                <div class="container-fluid p-4">
+                    <div class="card suggestion-card">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">Popüler Koleksiyonlar</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="popular-collection-item d-flex align-items-center mb-3">
+                                <img src="https://images.pexels.com/photos/205421/pexels-photo-205421.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                     alt="Collection" class="rounded me-3" width="40" height="40">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-0 small fw-bold">Teknoloji Ürünleri</h6>
+                                    <small class="text-muted">15 ürün</small>
+                                </div>
+                            </div>
+                            <div class="popular-collection-item d-flex align-items-center mb-3">
+                                <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                     alt="Collection" class="rounded me-3" width="40" height="40">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-0 small fw-bold">Ev Dekorasyonu</h6>
+                                    <small class="text-muted">8 ürün</small>
+                                </div>
+                            </div>
+                            <div class="popular-collection-item d-flex align-items-center">
+                                <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                     alt="Collection" class="rounded me-3" width="40" height="40">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-0 small fw-bold">Spor Ayakkabıları</h6>
+                                    <small class="text-muted">12 ürün</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Collection Modal -->
+    <div class="modal fade" id="createCollectionModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Yeni Koleksiyon Oluştur</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="collectionName" class="form-label">Koleksiyon Adı</label>
+                            <input type="text" class="form-control" id="collectionName" placeholder="Koleksiyon adını girin">
+                        </div>
+                        <div class="mb-3">
+                            <label for="collectionDescription" class="form-label">Açıklama</label>
+                            <textarea class="form-control" id="collectionDescription" rows="3" placeholder="Koleksiyon açıklaması (isteğe bağlı)"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label for="collectionCover" class="form-label">Kapak Resmi</label>
+                            <input type="file" class="form-control" id="collectionCover" accept="image/*">
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="privateCollection">
+                            <label class="form-check-label" for="privateCollection">
+                                Özel koleksiyon (sadece ben görebilirim)
+                            </label>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">İptal</button>
+                    <button type="button" class="btn btn-warning">Oluştur</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal (from explore.html) -->
+    <div class="modal fade" id="productDetailModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="productDetailTitle">Ürün Detayı</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img id="productDetailImage" src="" alt="Product" class="img-fluid rounded" style="width: 100%; height: 300px; object-fit: cover;">
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex flex-column h-100">
+                                <div class="mb-3">
+                                    <small class="text-muted" id="productCategory">Kategori</small>
+                                    <p class="text-muted mb-1" id="productBrand">Marka</p>
+                                    <h4 class="text-warning fw-bold mb-0" id="productPrice">₺0</h4>
+                                </div>
+                                
+                                <div class="flex-grow-1">
+                                    <p id="productDetailDescription" class="text-muted mb-3">Ürün açıklaması...</p>
+                                    
+                                    <div class="mb-3">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span id="productFeature1">Özellik 1</span>
+                                        </div>
+                                        <div class="d-flex align-items-center">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span id="productFeature2">Özellik 2</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="d-flex align-items-center justify-content-between mt-auto">
+                                    <div class="d-flex align-items-center">
+                                        <button class="btn btn-link p-0 me-3 interaction-btn like-btn">
+                                            <i class="bi bi-heart me-1"></i><span id="productLikes">0</span>
+                                        </button>
+                                        <button class="btn btn-link p-0 me-3 interaction-btn toggle-product-comments-btn">
+                                            <i class="bi bi-chat me-1"></i><span id="productComments">0</span>
+                                        </button>
+                                    </div>
+                                    <div class="d-flex align-items-center">
+                                        <button class="btn btn-link p-0 me-2 interaction-btn save-btn">
+                                            <i class="bi bi-bookmark"></i>
+                                        </button>
+                                        <button class="btn btn-link p-0 interaction-btn">
+                                            <i class="bi bi-share"></i>
+                                        </button>
+                                        <button class="btn btn-link p-0 ms-2 interaction-btn">
+                                            <i class="bi bi-box-arrow-up-right"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Actions -->
+                    <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top">
+                        <div class="d-flex align-items-center">
+                            <button class="btn btn-link p-0 me-3 interaction-btn">
+                                <i class="bi bi-heart me-1"></i><span id="productLikes">0</span>
+                            </button>
+                            <button class="btn btn-link p-0 me-3 interaction-btn toggle-product-comments-btn">
+                                <i class="bi bi-chat me-1"></i><span id="productComments">0</span>
+                            </button>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <button class="btn btn-link p-0 me-2 interaction-btn">
+                                <i class="bi bi-bookmark"></i>
+                            </button>
+                            <button class="btn btn-link p-0 interaction-btn">
+                                <i class="bi bi-share"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Comments Section -->
+                    <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3" id="productCommentsSection">
+                        <div class="add-comment mb-3">
+                            <div class="input-group">
+                                <input type="text" class="form-control comment-input" placeholder="Yorum ekle...">
+                                <button class="btn btn-warning add-comment-btn" type="button">
+                                    <i class="bi bi-send"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="comments-list">
+                            <div class="comment-item d-flex mb-3">
+                                <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                     alt="User" class="rounded-circle me-2" width="30" height="30">
+                                <div class="flex-grow-1">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <small class="fw-bold">mehmet_user</small>
+                                        <div class="comment-actions d-none">
+                                            <button class="btn btn-link btn-sm p-0 me-2 edit-comment-btn">
+                                                <i class="bi bi-pencil"></i>
+                                            </button>
+                                            <button class="btn btn-link btn-sm p-0 delete-comment-btn">
+                                                <i class="bi bi-trash"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <small class="text-muted comment-text">Harika bir ürün, çok beğendim!</small>
+                                    <div class="comment-edit-form d-none mt-2">
+                                        <div class="input-group input-group-sm">
+                                            <input type="text" class="form-control edit-comment-input" value="">
+                                            <button class="btn btn-warning btn-sm save-comment-btn">Kaydet</button>
+                                            <button class="btn btn-secondary btn-sm cancel-edit-btn">İptal</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="comment-item d-flex mb-3">
+                                <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                     alt="User" class="rounded-circle me-2" width="30" height="30">
+                                <div class="flex-grow-1">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <small class="fw-bold">sarah_tech</small>
+                                        <div class="comment-actions d-none">
+                                            <button class="btn btn-link btn-sm p-0 me-2 edit-comment-btn">
+                                                <i class="bi bi-pencil"></i>
+                                            </button>
+                                            <button class="btn btn-link btn-sm p-0 delete-comment-btn">
+                                                <i class="bi bi-trash"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <small class="text-muted comment-text">Fiyat performans açısından ideal.</small>
+                                    <div class="comment-edit-form d-none mt-2">
+                                        <div class="input-group input-group-sm">
+                                            <input type="text" class="form-control edit-comment-input" value="">
+                                            <button class="btn btn-warning btn-sm save-comment-btn">Kaydet</button>
+                                            <button class="btn btn-secondary btn-sm cancel-edit-btn">İptal</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="load-more-comments d-none">
+                            <button class="btn btn-link btn-sm p-0 text-warning load-more-comments-btn">
+                                Daha fazla yorum gör...
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5">
+        <div class="container">
+            <div class="row py-4">
+                <div class="col-12 text-center">
+                    <div class="footer-links mb-3">
+                        <a href="#" class="text-muted me-3 text-decoration-none">Hakkında</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Yardım</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İş Fırsatları</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Gizlilik</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Koşul</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İçerikler</a>
+                        <a href="#" class="text-muted text-decoration-none">Kurallar</a>
+                    </div>
+                    <small class="text-muted">© 2025 Nextalya</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/collections.js"></script>
+</body>
+</html>

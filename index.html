@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXTALYA - Ana Sayfa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/index.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-dark">NEX</span><span class="text-warning">TALYA</span>
+            </a>
+            
+            <div class="search-container mx-auto">
+                <div class="input-group">
+                    <input type="text" class="form-control border-0 bg-light" placeholder="Ara..." aria-label="Ara">
+                    <button class="btn btn-light border-0" type="button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="navbar-nav flex-row">
+                <a class="nav-link p-2 mx-1 active" href="index.html" title="Anasayfa"><i class="bi bi-house fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="explore.html" title="Keşfet"><i class="bi bi-compass fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="#" id="createPostBtn" title="Post Oluştur" data-bs-toggle="modal" data-bs-target="#postModal"><i class="bi bi-plus-circle fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="collections.html" title="Koleksiyonlar"><i class="bi bi-collection fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="saved.html" title="Kaydedilenler"><i class="bi bi-heart fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="notifications.html" title="Bildirimler"><i class="bi bi-bell fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="profile.html" title="Profil"><i class="bi bi-person-circle fs-5"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="mobile-bottom-nav d-md-none">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <div class="d-flex justify-content-around align-items-center py-2">
+                        <a class="nav-link p-2" href="index.html"><i class="bi bi-house-fill fs-5"></i></a>
+                        <a class="nav-link p-2" href="explore.html"><i class="bi bi-compass fs-5"></i></a>
+                        <a class="nav-link p-2" href="#" data-bs-toggle="modal" data-bs-target="#postModal"><i class="bi bi-plus-square fs-5"></i></a>
+                        <a class="nav-link p-2" href="saved.html"><i class="bi bi-heart fs-5"></i></a>
+                        <a class="nav-link p-2" href="profile.html"><i class="bi bi-person-circle fs-5"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-2 col-md-3 sidebar-container d-none d-md-block">
+                <div class="sidebar bg-white">
+                    <ul class="nav flex-column p-3">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link active sidebar-link" href="index.html">
+                                <i class="bi bi-house-fill me-3"></i>Anasayfa
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="explore.html">
+                                <i class="bi bi-compass me-3"></i>Keşfet
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="create-product.html">
+                                <i class="bi bi-plus-circle me-3"></i>Ürün Oluştur
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2" id="createProductSidebarItem" style="display: none;">
+                            <a class="nav-link sidebar-link" href="create-product.html">
+                                <i class="bi bi-plus-circle me-3"></i>Ürün Oluştur
+                            </a>
+                        </li>
+                        <!-- Business Account: Create Product (Hidden by default) -->
+                        <li class="nav-item mb-2 d-none" id="createProductSidebarBtn">
+                            <a class="nav-link sidebar-link" href="#" data-bs-toggle="modal" data-bs-target="#createProductModal">
+                                <i class="bi bi-plus-square me-3"></i>Ürün Oluştur
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="collections.html">
+                                <i class="bi bi-collection me-3"></i>Koleksiyonlar
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="saved.html">
+                                <i class="bi bi-heart me-3"></i>Kaydedilenler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="notifications.html">
+                                <i class="bi bi-bell me-3"></i>Bildirimler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="profile.html">
+                                <i class="bi bi-person me-3"></i>Profilim
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-8 col-md-6 main-content">
+                <div class="container-fluid p-4">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8 col-xl-7">
+                    <!-- Post Creation Widget -->
+                    <div class="card post-creation-widget mb-4">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="50" height="50">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-0 fw-bold">Jenny Wilson</h6>
+                                </div>
+                                <div class="dropdown">
+                                    <button class="btn btn-light dropdown-toggle btn-sm" type="button" data-bs-toggle="dropdown">
+                                        <i class="bi bi-globe me-1"></i>Herkese Açık
+                                    </button>
+                                    <ul class="dropdown-menu dropdown-menu-end bg-white">
+                                        <li><a class="dropdown-item" href="#"><i class="bi bi-globe me-2"></i>Herkese Açık</a></li>
+                                        <li><a class="dropdown-item" href="#"><i class="bi bi-people me-2"></i>Takipçilerim</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="post-input-area mb-3">
+                                <textarea class="form-control border-0 post-textarea" 
+                                          placeholder="Aklından ne geçiyor?" 
+                                          rows="3"
+                                          data-bs-toggle="modal" 
+                                          data-bs-target="#postModal"
+                                          readonly></textarea>
+                            </div>
+                            
+                            <div class="post-actions d-flex justify-content-between align-items-center">
+                                <div class="d-flex gap-3">
+                                    <button class="btn btn-link post-action-btn" data-bs-toggle="modal" data-bs-target="#postModal" data-post-type="photo">
+                                        <i class="bi bi-camera me-2"></i>Fotoğraf
+                                    </button>
+                                    <button class="btn btn-link post-action-btn" data-bs-toggle="modal" data-bs-target="#postModal" data-post-type="discussion">
+                                        <i class="bi bi-chat-dots me-2"></i>Konuşma Başlat
+                                    </button>
+                                    <button class="btn btn-link post-action-btn" data-bs-toggle="modal" data-bs-target="#postModal" data-post-type="poll">
+                                        <i class="bi bi-bar-chart me-2"></i>Anket
+                                    </button>
+                                </div>
+                                <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#postModal">
+                                    Paylaş
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Post Card 1 -->
+                    <div class="card post-card mb-4" data-post-type="discussion">
+                        <div class="card-header bg-white border-0">
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.pexels.com/photos/771742/pexels-photo-771742.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Tuğçe Kocagın</h6>
+                                    <small class="text-muted">@tugcekocagin • 1 hafta önce</small>
+                                </div>
+                                <span class="badge bg-info ms-auto">Konuşma</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Akıllı telefon üreticileri hakkında düşünceleriniz?</h5>
+                            <p class="card-text">Akıllı telefon üreticileri, her yıl yeni model çıkarmak yerine yazılım güncellemeleriyle eski cihazları daha uzun süre desteklemeli mi?</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="d-flex justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-3 interaction-btn">
+                                        <i class="bi bi-heart me-1"></i>12
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-chat me-1"></i>8
+                                    </button>
+                                </div>
+                                <button class="btn btn-link p-0 interaction-btn">
+                                    <i class="bi bi-share"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Post Card 2 -->
+                    <div class="card post-card mb-4" data-post-type="repost">
+                        <div class="card-header bg-white border-0">
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Ayşe Kaya</h6>
+                                    <small class="text-muted">@aysekaya • 2 saat önce</small>
+                                </div>
+                                <span class="badge bg-secondary ms-auto">Repost</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <p class="mb-3">Bu sneaker'lar gerçekten harika! Hem rahat hem de şık. Günlük kullanım için mükemmel 👟✨</p>
+                            
+                            <!-- Reposted Product Card -->
+                            <div class="repost-product-card border rounded p-3 bg-light">
+                                <div class="row align-items-center">
+                                    <div class="col-3">
+                                        <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop" 
+                                             alt="Sneakers" class="img-fluid rounded" style="cursor: pointer;" onclick="openProductDetail('air-max-270')">
+                                    </div>
+                                    <div class="col-9">
+                                        <div class="d-flex justify-content-between align-items-start mb-2">
+                                            <div>
+                                                <small class="text-muted">Ayakkabı</small>
+                                                <h6 class="mb-1 fw-bold" style="cursor: pointer;" onclick="openProductDetail('air-max-270')">Air Max 270</h6>
+                                                <small class="text-muted">Nike</small>
+                                            </div>
+                                            <button class="btn btn-outline-warning btn-sm" onclick="openProductDetail('air-max-270')">İncele</button>
+                                        </div>
+                                        <p class="price-tag fw-bold text-warning mb-0">₺2.199</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="d-flex justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-3 interaction-btn">
+                                        <i class="bi bi-heart me-1"></i>324
+                                    </button>
+                                    <button class="btn btn-link p-0 me-3 interaction-btn" onclick="toggleComments(this)">
+                                        <i class="bi bi-chat me-1"></i>45
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-arrow-repeat me-1"></i>12
+                                    </button>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-2 interaction-btn">
+                                        <i class="bi bi-bookmark"></i>
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-share"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Comments Section -->
+                        <div class="comments-section d-none">
+                            <div class="border-top p-3">
+                                <div class="comment-item mb-3">
+                                    <div class="d-flex">
+                                        <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                             alt="Profile" class="rounded-circle me-3" width="32" height="32">
+                                        <div class="flex-grow-1">
+                                            <div class="d-flex align-items-center mb-1">
+                                                <h6 class="mb-0 me-2 fw-bold" style="cursor: pointer;" onclick="goToProfile('mehmet')">Mehmet Demir</h6>
+                                                <small class="text-muted">2 saat önce</small>
+                                                <div class="dropdown ms-auto">
+                                                    <button class="btn btn-link btn-sm p-0" data-bs-toggle="dropdown">
+                                                        <i class="bi bi-three-dots"></i>
+                                                    </button>
+                                                    <ul class="dropdown-menu dropdown-menu-end">
+                                                        <li><a class="dropdown-item" href="#"><i class="bi bi-pencil me-2"></i>Düzenle</a></li>
+                                                        <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-trash me-2"></i>Sil</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <p class="mb-0">Bende de aynı model var, gerçekten çok rahat!</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="comment-item mb-3">
+                                    <div class="d-flex">
+                                        <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                             alt="Profile" class="rounded-circle me-3" width="32" height="32">
+                                        <div class="flex-grow-1">
+                                            <div class="d-flex align-items-center mb-1">
+                                                <h6 class="mb-0 me-2 fw-bold" style="cursor: pointer;" onclick="goToProfile('sarah')">Sarah Johnson</h6>
+                                                <small class="text-muted">1 saat önce</small>
+                                                <div class="dropdown ms-auto">
+                                                    <button class="btn btn-link btn-sm p-0" data-bs-toggle="dropdown">
+                                                        <i class="bi bi-three-dots"></i>
+                                                    </button>
+                                                    <ul class="dropdown-menu dropdown-menu-end">
+                                                        <li><a class="dropdown-item" href="#"><i class="bi bi-pencil me-2"></i>Düzenle</a></li>
+                                                        <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-trash me-2"></i>Sil</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <p class="mb-0">Hangi renkleri var acaba? 🤔</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Add Comment -->
+                                <div class="add-comment">
+                                    <div class="d-flex">
+                                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                             alt="Profile" class="rounded-circle me-3" width="32" height="32">
+                                        <div class="flex-grow-1">
+                                            <div class="input-group">
+                                                <input type="text" class="form-control border-0 bg-light" placeholder="Yorum ekle..." style="border-radius: 20px;">
+                                                <button class="btn btn-warning ms-2" style="border-radius: 20px;">
+                                                    <i class="bi bi-send"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Post Card 3 - Poll -->
+                    <div class="card post-card mb-4" data-post-type="poll">
+                        <div class="card-header bg-white border-0">
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Sarah Johnson</h6>
+                                    <small class="text-muted">@sarahjohnson • 3 gün önce</small>
+                                </div>
+                                <span class="badge bg-success ms-auto">Anket</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Hangi alışveriş kategorisini daha çok tercih ediyorsunuz?</h5>
+                            <p class="card-text mb-3">Online alışverişte en çok hangi kategoriden ürün satın alıyorsunuz?</p>
+                            
+                            <div class="poll-options">
+                                <div class="poll-option mb-2">
+                                    <div class="d-flex align-items-center p-2 border rounded poll-choice" data-votes="45">
+                                        <span class="flex-grow-1">Elektronik</span>
+                                        <span class="text-muted">45%</span>
+                                    </div>
+                                    <div class="poll-progress">
+                                        <div class="poll-progress-bar" style="width: 45%"></div>
+                                    </div>
+                                </div>
+                                <div class="poll-option mb-2">
+                                    <div class="d-flex align-items-center p-2 border rounded poll-choice" data-votes="35">
+                                        <span class="flex-grow-1">Moda & Giyim</span>
+                                        <span class="text-muted">35%</span>
+                                    </div>
+                                    <div class="poll-progress">
+                                        <div class="poll-progress-bar" style="width: 35%"></div>
+                                    </div>
+                                </div>
+                                <div class="poll-option mb-2">
+                                    <div class="d-flex align-items-center p-2 border rounded poll-choice" data-votes="20">
+                                        <span class="flex-grow-1">Ev & Yaşam</span>
+                                        <span class="text-muted">20%</span>
+                                    </div>
+                                    <div class="poll-progress">
+                                        <div class="poll-progress-bar" style="width: 20%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <small class="text-muted">127 kişi oy verdi</small>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="d-flex justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-3 interaction-btn">
+                                        <i class="bi bi-heart me-1"></i>23
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-chat me-1"></i>15
+                                    </button>
+                                </div>
+                                <button class="btn btn-link p-0 interaction-btn">
+                                    <i class="bi bi-share"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Post Card 4 - Discussion -->
+                    <div class="card post-card mb-4" data-post-type="discussion">
+                        <div class="card-header bg-white border-0">
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Mike Chen</h6>
+                                    <small class="text-muted">@mikechen • 5 gün önce</small>
+                                </div>
+                                <span class="badge bg-info ms-auto">Konuşma</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Sürdürülebilir alışveriş alışkanlıkları</h5>
+                            <p class="card-text">Çevre dostu ürünleri tercih etmek için hangi kriterlere dikkat ediyorsunuz? Sürdürülebilir markaları nasıl seçiyorsunuz?</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="d-flex justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-3 interaction-btn">
+                                        <i class="bi bi-heart me-1"></i>18
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-chat me-1"></i>12
+                                    </button>
+                                </div>
+                                <button class="btn btn-link p-0 interaction-btn">
+                                    <i class="bi bi-share"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Post Card 5 - Product -->
+                    <div class="card post-card mb-4" data-post-type="repost">
+                        <div class="card-header bg-white border-0">
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Mehmet Demir</h6>
+                                    <small class="text-muted">@mehmetdemir • 4 saat önce</small>
+                                </div>
+                                <span class="badge bg-secondary ms-auto">Repost</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <p class="mb-3">Yeni aldığım bluetooth kulaklık çok kaliteli ses veriyor. Müzik dinleme keyfi bambaşka 🎵</p>
+                            
+                            <!-- Reposted Product Card -->
+                            <div class="repost-product-card border rounded p-3 bg-light">
+                                <div class="row align-items-center">
+                                    <div class="col-3">
+                                        <img src="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=200&h=200&fit=crop" 
+                                             alt="Headphones" class="img-fluid rounded" style="cursor: pointer;" onclick="openProductDetail('wh-1000xm4')">
+                                    </div>
+                                    <div class="col-9">
+                                        <div class="d-flex justify-content-between align-items-start mb-2">
+                                            <div>
+                                                <small class="text-muted">Elektronik</small>
+                                                <h6 class="mb-1 fw-bold" style="cursor: pointer;" onclick="openProductDetail('wh-1000xm4')">WH-1000XM4</h6>
+                                                <small class="text-muted">Sony</small>
+                                            </div>
+                                            <button class="btn btn-outline-warning btn-sm" onclick="openProductDetail('wh-1000xm4')">İncele</button>
+                                        </div>
+                                        <p class="price-tag fw-bold text-warning mb-0">₺4.599</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="d-flex justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-3 interaction-btn">
+                                        <i class="bi bi-heart me-1"></i>187
+                                    </button>
+                                    <button class="btn btn-link p-0 me-3 interaction-btn" onclick="toggleComments(this)">
+                                        <i class="bi bi-chat me-1"></i>23
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-arrow-repeat me-1"></i>8
+                                    </button>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-2 interaction-btn">
+                                        <i class="bi bi-bookmark"></i>
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-share"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Comments Section -->
+                        <div class="comments-section d-none">
+                            <div class="border-top p-3">
+                                <div class="comment-item mb-3">
+                                    <div class="d-flex">
+                                        <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                             alt="Profile" class="rounded-circle me-3" width="32" height="32">
+                                        <div class="flex-grow-1">
+                                            <div class="d-flex align-items-center mb-1">
+                                                <h6 class="mb-0 me-2 fw-bold" style="cursor: pointer;" onclick="goToProfile('mike')">Mike Chen</h6>
+                                                <small class="text-muted">3 saat önce</small>
+                                                <div class="dropdown ms-auto">
+                                                    <button class="btn btn-link btn-sm p-0" data-bs-toggle="dropdown">
+                                                        <i class="bi bi-three-dots"></i>
+                                                    </button>
+                                                    <ul class="dropdown-menu dropdown-menu-end">
+                                                        <li><a class="dropdown-item" href="#"><i class="bi bi-pencil me-2"></i>Düzenle</a></li>
+                                                        <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-trash me-2"></i>Sil</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <p class="mb-0">Sony'nin noise cancelling teknolojisi gerçekten mükemmel!</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Add Comment -->
+                                <div class="add-comment">
+                                    <div class="d-flex">
+                                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                             alt="Profile" class="rounded-circle me-3" width="32" height="32">
+                                        <div class="flex-grow-1">
+                                            <div class="input-group">
+                                                <input type="text" class="form-control border-0 bg-light" placeholder="Yorum ekle..." style="border-radius: 20px;">
+                                                <button class="btn btn-warning ms-2" style="border-radius: 20px;">
+                                                    <i class="bi bi-send"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Post Card 6 - Poll -->
+                    <div class="card post-card mb-4" data-post-type="poll">
+                        <div class="card-header bg-white border-0">
+                            <div class="d-flex align-items-center">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Jenny Wilson</h6>
+                                    <small class="text-muted">@jennywilson • 2 gün önce</small>
+                                </div>
+                                <span class="badge bg-success ms-auto">Anket</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">En çok hangi ödeme yöntemini kullanıyorsunuz?</h5>
+                            <p class="card-text mb-3">Online alışverişte tercih ettiğiniz ödeme yöntemi hangisi?</p>
+                            
+                            <div class="poll-options">
+                                <div class="poll-option mb-2">
+                                    <div class="d-flex align-items-center p-2 border rounded poll-choice" data-votes="60">
+                                        <span class="flex-grow-1">Kredi Kartı</span>
+                                        <span class="text-muted">60%</span>
+                                    </div>
+                                    <div class="poll-progress">
+                                        <div class="poll-progress-bar" style="width: 60%"></div>
+                                    </div>
+                                </div>
+                                <div class="poll-option mb-2">
+                                    <div class="d-flex align-items-center p-2 border rounded poll-choice" data-votes="25">
+                                        <span class="flex-grow-1">Kapıda Ödeme</span>
+                                        <span class="text-muted">25%</span>
+                                    </div>
+                                    <div class="poll-progress">
+                                        <div class="poll-progress-bar" style="width: 25%"></div>
+                                    </div>
+                                </div>
+                                <div class="poll-option mb-2">
+                                    <div class="d-flex align-items-center p-2 border rounded poll-choice" data-votes="15">
+                                        <span class="flex-grow-1">Dijital Cüzdan</span>
+                                        <span class="text-muted">15%</span>
+                                    </div>
+                                    <div class="poll-progress">
+                                        <div class="poll-progress-bar" style="width: 15%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <small class="text-muted">89 kişi oy verdi</small>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <div class="d-flex justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-3 interaction-btn">
+                                        <i class="bi bi-heart me-1"></i>31
+                                    </button>
+                                    <button class="btn btn-link p-0 me-3 interaction-btn" onclick="toggleComments(this)">
+                                        <i class="bi bi-chat me-1"></i>19
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-arrow-repeat me-1"></i>5
+                                    </button>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-2 interaction-btn">
+                                        <i class="bi bi-bookmark"></i>
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-share"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Comments Section -->
+                        <div class="comments-section d-none">
+                            <div class="border-top p-3">
+                                <div class="text-center py-4">
+                                    <div class="mb-3">
+                                        <i class="bi bi-chat-dots display-4 text-muted"></i>
+                                    </div>
+                                    <h6 class="text-muted">Henüz hiç yorum yok, ilk yorumu siz yapın</h6>
+                                </div>
+                                <!-- Add Comment -->
+                                <div class="add-comment">
+                                    <div class="d-flex">
+                                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                             alt="Profile" class="rounded-circle me-3" width="32" height="32">
+                                        <div class="flex-grow-1">
+                                            <div class="input-group">
+                                                <input type="text" class="form-control border-0 bg-light" placeholder="Yorum ekle..." style="border-radius: 20px;">
+                                                <button class="btn btn-warning ms-2" style="border-radius: 20px;">
+                                                    <i class="bi bi-send"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Load More Button -->
+                    <div class="text-center mb-4">
+                        <button class="btn btn-warning btn-load-more">Daha Fazla Göster</button>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-2 col-md-3 right-sidebar d-none d-md-block">
+                <div class="container-fluid p-4">
+                    <div class="card suggestion-card">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">Öneriler</h6>
+                        </div>
+                        <div class="card-body">
+                            <!-- Suggested User 1 -->
+                            <div class="suggested-user d-flex align-items-center mb-3">
+                                <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-0 fw-bold">Ezra Gregory</h6>
+                                    <small class="text-muted">@ezragregory</small>
+                                </div>
+                                <button class="btn btn-warning btn-sm">Takip Et</button>
+                            </div>
+                            
+                            <!-- Suggested User 2 -->
+                            <div class="suggested-user d-flex align-items-center mb-3">
+                                <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-0 fw-bold">Sarah Johnson</h6>
+                                    <small class="text-muted">@sarahjohnson</small>
+                                </div>
+                                <button class="btn btn-warning btn-sm">Takip Et</button>
+                            </div>
+                            
+                            <!-- Suggested User 3 -->
+                            <div class="suggested-user d-flex align-items-center mb-3">
+                                <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-0 fw-bold">Mike Chen</h6>
+                                    <small class="text-muted">@mikechen</small>
+                                </div>
+                                <button class="btn btn-warning btn-sm">Takip Et</button>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button class="btn btn-outline-warning btn-sm">Daha fazla kişi</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Post Creation Modal -->
+    <div class="modal fade" id="postModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Gönderi Oluştur</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                             alt="Profile" class="rounded-circle me-3" width="50" height="50">
+                        <div>
+                            <h6 class="mb-0 fw-bold">Jenny Wilson</h6>
+                        </div>
+                        <div class="dropdown ms-auto">
+                            <button class="btn btn-light dropdown-toggle btn-sm" type="button" data-bs-toggle="dropdown">
+                                <i class="bi bi-globe me-1"></i>Herkese Açık
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end bg-white">
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-globe me-2"></i>Herkese Açık</a></li>
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-people me-2"></i>Takipçilerim</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Post Type Tabs -->
+                    <ul class="nav nav-pills mb-3" id="postTypeTabs">
+                        <li class="nav-item">
+                            <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#generalPost">
+                                <i class="bi bi-pencil me-2"></i>Genel
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#discussionPost">
+                                <i class="bi bi-chat-dots me-2"></i>Konuşma
+                            </button>
+                        </li>
+                        <li class="nav-item">
+                            <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pollPost">
+                                <i class="bi bi-bar-chart me-2"></i>Anket
+                            </button>
+                        </li>
+                    </ul>
+                    
+                    <div class="tab-content">
+                        <!-- General Post -->
+                        <div class="tab-pane fade show active" id="generalPost">
+                            <textarea class="form-control mb-3" placeholder="Aklından ne geçiyor?" rows="4"></textarea>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Fotoğraf Ekle</label>
+                                <div class="photo-upload-area border-2 border-dashed rounded p-4 text-center">
+                                    <i class="bi bi-cloud-upload display-4 text-muted mb-2"></i>
+                                    <p class="text-muted mb-2">Fotoğrafları buraya sürükleyin veya tıklayın</p>
+                                    <input type="file" class="form-control d-none" multiple accept="image/*">
+                                    <button class="btn btn-outline-primary btn-sm">Dosya Seç</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Discussion Post -->
+                        <div class="tab-pane fade" id="discussionPost">
+                            <div class="mb-3">
+                                <label class="form-label">Konuşma Başlığı</label>
+                                <input type="text" class="form-control" placeholder="Konuşma başlığını yazın...">
+                            </div>
+                            <textarea class="form-control mb-3" placeholder="Aklından ne geçiyor?" rows="4"></textarea>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Kategori</label>
+                                <select class="form-select">
+                                    <option value="">Kategori seçin</option>
+                                    <option value="teknoloji">Teknoloji</option>
+                                    <option value="moda">Moda</option>
+                                    <option value="ev-yasam">Ev & Yaşam</option>
+                                    <option value="spor">Spor</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <!-- Poll Post -->
+                        <div class="tab-pane fade" id="pollPost">
+                            <div class="mb-3">
+                                <label class="form-label">Anket Sorusu</label>
+                                <input type="text" class="form-control" placeholder="Anket sorunuzu yazın...">
+                            </div>
+                            <textarea class="form-control mb-3" placeholder="Aklından ne geçiyor?" rows="3"></textarea>
+                            
+                            <div class="poll-options mb-3">
+                                <label class="form-label">Seçenekler</label>
+                                <div class="poll-option mb-2">
+                                    <div class="input-group">
+                                        <span class="input-group-text">1</span>
+                                        <input type="text" class="form-control" placeholder="Seçenek 1">
+                                        <button class="btn btn-outline-danger" type="button" disabled>
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="poll-option mb-2">
+                                    <div class="input-group">
+                                        <span class="input-group-text">2</span>
+                                        <input type="text" class="form-control" placeholder="Seçenek 2">
+                                        <button class="btn btn-outline-danger" type="button" disabled>
+                                            <i class="bi bi-trash"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div id="additionalOptions"></div>
+                                <button class="btn btn-outline-primary btn-sm" id="addPollOption">
+                                    <i class="bi bi-plus-circle me-1"></i>Seçenek Ekle
+                                </button>
+                                <small class="text-muted d-block mt-1">Maksimum 5 seçenek ekleyebilirsiniz</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">İptal</button>
+                    <button type="button" class="btn btn-warning">Paylaş</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="modal fade" id="productDetailModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <div class="d-flex align-items-center">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                             alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                        <div>
+                            <h6 class="mb-0 fw-bold">abdullah balkıçı</h6>
+                            <small class="text-muted">@admin</small>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img id="productDetailImage" src="" alt="Product" class="img-fluid rounded mb-3">
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h4 id="productDetailTitle" class="fw-bold"></h4>
+                                <button class="btn btn-link p-0">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                </button>
+                            </div>
+                            
+                            <p id="productDetailDescription" class="text-muted mb-4"></p>
+                            
+                            <!-- Product Features -->
+                            <div class="product-features mb-4">
+                                <div class="d-flex align-items-center mb-2 p-2 bg-light rounded">
+                                    <i class="bi bi-check-circle text-success me-2"></i>
+                                    <span id="feature1">Özellik 1</span>
+                                </div>
+                                <div class="d-flex align-items-center mb-2 p-2 bg-light rounded">
+                                    <i class="bi bi-check-circle text-success me-2"></i>
+                                    <span id="feature2">Özellik 2</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer border-0">
+                    <div class="d-flex justify-content-between w-100 align-items-center">
+                        <div class="d-flex align-items-center">
+                            <button class="btn btn-link p-0 me-3 interaction-btn">
+                                <i class="bi bi-heart me-1"></i><span id="productLikes">2</span>
+                            </button>
+                            <button class="btn btn-link p-0 me-3 interaction-btn" onclick="toggleProductComments()">
+                                <i class="bi bi-chat me-1"></i><span id="productComments">4</span>
+                            </button>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <button class="btn btn-link p-0 me-2 interaction-btn">
+                                <i class="bi bi-bookmark"></i>
+                            </button>
+                            <button class="btn btn-link p-0 interaction-btn">
+                                <i class="bi bi-share"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Product Comments Section -->
+                    <div id="productCommentsSection" class="w-100 mt-3 d-none">
+                        <div class="border-top pt-3">
+                            <div class="comment-item mb-3">
+                                <div class="d-flex">
+                                    <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                         alt="Profile" class="rounded-circle me-3" width="32" height="32">
+                                    <div class="flex-grow-1">
+                                        <div class="d-flex align-items-center mb-1">
+                                            <h6 class="mb-0 me-2 fw-bold" style="cursor: pointer;" onclick="goToProfile('user1')">Kullanıcı 1</h6>
+                                            <small class="text-muted">1 saat önce</small>
+                                            <div class="dropdown ms-auto">
+                                                <button class="btn btn-link btn-sm p-0" data-bs-toggle="dropdown">
+                                                    <i class="bi bi-three-dots"></i>
+                                                </button>
+                                                <ul class="dropdown-menu dropdown-menu-end">
+                                                    <li><a class="dropdown-item" href="#"><i class="bi bi-pencil me-2"></i>Düzenle</a></li>
+                                                    <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-trash me-2"></i>Sil</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <p class="mb-0">Çok güzel bir ürün, tavsiye ederim!</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Add Comment -->
+                            <div class="add-comment">
+                                <div class="d-flex">
+                                    <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                         alt="Profile" class="rounded-circle me-3" width="32" height="32">
+                                    <div class="flex-grow-1">
+                                        <div class="input-group">
+                                            <input type="text" class="form-control border-0 bg-light" placeholder="Yorum ekle..." style="border-radius: 20px;">
+                                            <button class="btn btn-warning ms-2" style="border-radius: 20px;">
+                                                <i class="bi bi-send"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5">
+        <div class="container">
+            <div class="row py-4">
+                <div class="col-12 text-center">
+                    <div class="footer-links mb-3">
+                        <a href="#" class="text-muted me-3 text-decoration-none">Hakkında</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Yardım</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İş Fırsatları</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Gizlilik</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Koşul</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İçerikler</a>
+                        <a href="#" class="text-muted text-decoration-none">Kurallar</a>
+                    </div>
+                    <small class="text-muted">© 2025 Nextalya</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXTALYA - Bildirimler</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-dark">NEX</span><span class="text-warning">TALYA</span>
+            </a>
+            
+            <div class="search-container mx-auto">
+                <div class="input-group">
+                    <input type="text" class="form-control border-0 bg-light" placeholder="Ara..." aria-label="Ara">
+                    <button class="btn btn-light border-0" type="button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="navbar-nav flex-row">
+                <a class="nav-link p-2 mx-1" href="index.html" title="Anasayfa"><i class="bi bi-house fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="explore.html" title="Keşfet"><i class="bi bi-compass fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="index.html#createPost" title="Post Oluştur"><i class="bi bi-plus-circle fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="collections.html" title="Koleksiyonlar"><i class="bi bi-collection fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="saved.html" title="Kaydedilenler"><i class="bi bi-heart fs-5"></i></a>
+                <a class="nav-link p-2 mx-1 active" href="notifications.html" title="Bildirimler"><i class="bi bi-bell fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="profile.html" title="Profil"><i class="bi bi-person-circle fs-5"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-2 col-md-3 sidebar-container">
+                <div class="sidebar bg-white">
+                    <ul class="nav flex-column p-3">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="index.html">
+                                <i class="bi bi-house me-3"></i>Anasayfa
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="explore.html">
+                                <i class="bi bi-compass me-3"></i>Keşfet
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="collections.html">
+                                <i class="bi bi-collection me-3"></i>Koleksiyonlar
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="saved.html">
+                                <i class="bi bi-heart me-3"></i>Kaydedilenler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link active sidebar-link" href="notifications.html">
+                                <i class="bi bi-bell-fill me-3"></i>Bildirimler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="profile.html">
+                                <i class="bi bi-person me-3"></i>Profilim
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-7 col-md-6 main-content">
+                <div class="container-fluid p-4">
+                    <!-- Page Header -->
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h4 class="mb-0 fw-bold">Bildirimler</h4>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-outline-secondary btn-sm" id="markAllReadBtn">
+                                <i class="bi bi-check2-all me-1"></i>Tümünü Okundu İşaretle
+                            </button>
+                            <button class="btn btn-outline-danger btn-sm" id="clearAllBtn">
+                                <i class="bi bi-trash me-1"></i>Tümünü Temizle
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Notification Tabs -->
+                    <div class="notification-tabs mb-4">
+                        <div class="d-flex justify-content-start">
+                            <button class="notification-tab active" data-tab="all">
+                                <i class="bi bi-bell me-2"></i>Tümü
+                                <span class="badge bg-warning ms-2">12</span>
+                            </button>
+                            <button class="notification-tab" data-tab="likes">
+                                <i class="bi bi-heart me-2"></i>Beğeniler
+                                <span class="badge bg-secondary ms-2">5</span>
+                            </button>
+                            <button class="notification-tab" data-tab="comments">
+                                <i class="bi bi-chat me-2"></i>Yorumlar
+                                <span class="badge bg-secondary ms-2">3</span>
+                            </button>
+                            <button class="notification-tab" data-tab="follows">
+                                <i class="bi bi-person-plus me-2"></i>Takipçiler
+                                <span class="badge bg-secondary ms-2">4</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Notifications List -->
+                    <div class="notifications-list" id="notificationsList">
+                        <!-- Like Notification -->
+                        <div class="notification-item unread" data-type="like">
+                            <div class="notification-avatar">
+                                <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Sarah Johnson" class="rounded-circle">
+                                <div class="notification-icon like-icon">
+                                    <i class="bi bi-heart-fill"></i>
+                                </div>
+                            </div>
+                            <div class="notification-content">
+                                <div class="notification-text">
+                                    <strong>Sarah Johnson</strong> gönderinizi beğendi: "Air Max 270 - Harika bir ayakkabı!"
+                                </div>
+                                <div class="notification-time">2 dakika önce</div>
+                            </div>
+                            <div class="notification-actions">
+                                <button class="btn btn-sm btn-outline-primary">Görüntüle</button>
+                            </div>
+                        </div>
+
+                        <!-- Comment Notification -->
+                        <div class="notification-item unread" data-type="comment">
+                            <div class="notification-avatar">
+                                <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Mehmet Demir" class="rounded-circle">
+                                <div class="notification-icon comment-icon">
+                                    <i class="bi bi-chat-fill"></i>
+                                </div>
+                            </div>
+                            <div class="notification-content">
+                                <div class="notification-text">
+                                    <strong>Mehmet Demir</strong> gönderinize yorum yaptı: "Bu ürünü ben de kullanıyorum, gerçekten çok iyi!"
+                                </div>
+                                <div class="notification-time">5 dakika önce</div>
+                            </div>
+                            <div class="notification-actions">
+                                <button class="btn btn-sm btn-outline-primary">Yanıtla</button>
+                            </div>
+                        </div>
+
+                        <!-- Follow Notification -->
+                        <div class="notification-item unread" data-type="follow">
+                            <div class="notification-avatar">
+                                <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Ayşe Kaya" class="rounded-circle">
+                                <div class="notification-icon follow-icon">
+                                    <i class="bi bi-person-plus-fill"></i>
+                                </div>
+                            </div>
+                            <div class="notification-content">
+                                <div class="notification-text">
+                                    <strong>Ayşe Kaya</strong> sizi takip etmeye başladı
+                                </div>
+                                <div class="notification-time">10 dakika önce</div>
+                            </div>
+                            <div class="notification-actions">
+                                <button class="btn btn-sm btn-warning">Takip Et</button>
+                            </div>
+                        </div>
+
+                        <!-- Like Notification (Read) -->
+                        <div class="notification-item read" data-type="like">
+                            <div class="notification-avatar">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Abdullah Balkıçı" class="rounded-circle">
+                                <div class="notification-icon like-icon">
+                                    <i class="bi bi-heart-fill"></i>
+                                </div>
+                            </div>
+                            <div class="notification-content">
+                                <div class="notification-text">
+                                    <strong>Abdullah Balkıçı</strong> ve <strong>3 kişi daha</strong> gönderinizi beğendi
+                                </div>
+                                <div class="notification-time">1 saat önce</div>
+                            </div>
+                            <div class="notification-actions">
+                                <button class="btn btn-sm btn-outline-primary">Görüntüle</button>
+                            </div>
+                        </div>
+
+                        <!-- Comment Notification (Read) -->
+                        <div class="notification-item read" data-type="comment">
+                            <div class="notification-avatar">
+                                <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Sarah Johnson" class="rounded-circle">
+                                <div class="notification-icon comment-icon">
+                                    <i class="bi bi-chat-fill"></i>
+                                </div>
+                            </div>
+                            <div class="notification-content">
+                                <div class="notification-text">
+                                    <strong>Sarah Johnson</strong> yorumunuzu beğendi
+                                </div>
+                                <div class="notification-time">2 saat önce</div>
+                            </div>
+                            <div class="notification-actions">
+                                <button class="btn btn-sm btn-outline-primary">Görüntüle</button>
+                            </div>
+                        </div>
+
+                        <!-- Follow Notification (Read) -->
+                        <div class="notification-item read" data-type="follow">
+                            <div class="notification-avatar">
+                                <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Mehmet Demir" class="rounded-circle">
+                                <div class="notification-icon follow-icon">
+                                    <i class="bi bi-person-plus-fill"></i>
+                                </div>
+                            </div>
+                            <div class="notification-content">
+                                <div class="notification-text">
+                                    <strong>Mehmet Demir</strong> sizi takip etmeye başladı
+                                </div>
+                                <div class="notification-time">3 saat önce</div>
+                            </div>
+                            <div class="notification-actions">
+                                <button class="btn btn-sm btn-outline-secondary">Takip Ediliyor</button>
+                            </div>
+                        </div>
+
+                        <!-- More notifications... -->
+                        <div class="notification-item read" data-type="like">
+                            <div class="notification-avatar">
+                                <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                     alt="Ayşe Kaya" class="rounded-circle">
+                                <div class="notification-icon like-icon">
+                                    <i class="bi bi-heart-fill"></i>
+                                </div>
+                            </div>
+                            <div class="notification-content">
+                                <div class="notification-text">
+                                    <strong>Ayşe Kaya</strong> koleksiyonunuzu beğendi: "Teknoloji Ürünleri"
+                                </div>
+                                <div class="notification-time">1 gün önce</div>
+                            </div>
+                            <div class="notification-actions">
+                                <button class="btn btn-sm btn-outline-primary">Görüntüle</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Load More Button -->
+                    <div class="text-center mt-4">
+                        <button class="btn btn-outline-warning btn-load-more" id="loadMoreNotifications">
+                            Daha Fazla Bildirim Göster
+                        </button>
+                    </div>
+
+                    <!-- Empty State (Hidden by default) -->
+                    <div class="text-center mt-5 d-none" id="emptyState">
+                        <div class="mb-4">
+                            <i class="bi bi-bell display-1 text-muted"></i>
+                        </div>
+                        <h5 class="text-muted mb-3">Henüz bildiriminiz yok</h5>
+                        <p class="text-muted">Yeni bildirimler burada görünecek</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-3 col-md-3 right-sidebar">
+                <div class="container-fluid p-4">
+                    <div class="card suggestion-card">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">Bildirim Ayarları</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="form-check form-switch mb-3">
+                                <input class="form-check-input" type="checkbox" id="pushNotifications" checked>
+                                <label class="form-check-label" for="pushNotifications">
+                                    Push Bildirimleri
+                                </label>
+                            </div>
+                            <div class="form-check form-switch mb-3">
+                                <input class="form-check-input" type="checkbox" id="emailNotifications" checked>
+                                <label class="form-check-label" for="emailNotifications">
+                                    E-posta Bildirimleri
+                                </label>
+                            </div>
+                            <div class="form-check form-switch mb-3">
+                                <input class="form-check-input" type="checkbox" id="likeNotifications" checked>
+                                <label class="form-check-label" for="likeNotifications">
+                                    Beğeni Bildirimleri
+                                </label>
+                            </div>
+                            <div class="form-check form-switch mb-3">
+                                <input class="form-check-input" type="checkbox" id="commentNotifications" checked>
+                                <label class="form-check-label" for="commentNotifications">
+                                    Yorum Bildirimleri
+                                </label>
+                            </div>
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" id="followNotifications" checked>
+                                <label class="form-check-label" for="followNotifications">
+                                    Takip Bildirimleri
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card suggestion-card mt-4">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">Aktivite Özeti</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted">Bu hafta beğeni</span>
+                                <strong>24</strong>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted">Bu hafta yorum</span>
+                                <strong>8</strong>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted">Yeni takipçi</span>
+                                <strong>12</strong>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span class="text-muted">Profil görüntüleme</span>
+                                <strong>156</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5">
+        <div class="container">
+            <div class="row py-4">
+                <div class="col-12 text-center">
+                    <div class="footer-links mb-3">
+                        <a href="#" class="text-muted me-3 text-decoration-none">Hakkında</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Yardım</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İş Fırsatları</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Gizlilik</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Koşul</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İçerikler</a>
+                        <a href="#" class="text-muted text-decoration-none">Kurallar</a>
+                    </div>
+                    <small class="text-muted">© 2025 Nextalya</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/notifications.js"></script>
+</body>
+</html>

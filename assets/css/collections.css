@@ -1,0 +1,170 @@
+/* NEXTALYA Collections page specific styles */
+
+/* Collections Page Styles */
+.collection-view {
+    min-height: 60vh;
+}
+
+.user-collection-card {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.user-collection-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.collection-item-card {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.collection-item-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.user-collections-header {
+    background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid var(--border-color);
+}
+
+.collection-detail-header {
+    background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid var(--border-color);
+}
+
+.breadcrumb {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "›";
+    color: var(--text-muted);
+    font-weight: bold;
+}
+
+.breadcrumb-item a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.breadcrumb-item a:hover {
+    color: #e6b000;
+    text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+    color: var(--dark-color);
+    font-weight: 600;
+}
+
+.popular-collection-item {
+    transition: all 0.2s ease;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.popular-collection-item:hover {
+    background-color: var(--hover-color);
+}
+
+/* Collection Stats Badges */
+.badge.bg-light {
+    color: var(--dark-color) !important;
+    font-weight: 500;
+}
+
+.badge.bg-light:hover {
+    background-color: var(--primary-color) !important;
+    color: var(--dark-color) !important;
+}
+
+/* Follow Button States */
+.follow-user-btn.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.follow-user-btn.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+/* Like Button States */
+.like-user-btn.btn-danger,
+.like-collection-btn.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.like-user-btn.btn-danger:hover,
+.like-collection-btn.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+/* Collection Grid Responsive */
+@media (max-width: 767.98px) {
+    .user-collections-header,
+    .collection-detail-header {
+        padding: 16px;
+    }
+    
+    .user-collections-header .d-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .user-collections-header img {
+        margin: 0 auto 16px;
+    }
+    
+    .collection-detail-header .d-flex {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    
+    .collection-detail-header .d-flex .d-flex {
+        margin-top: 16px;
+        align-self: stretch;
+        justify-content: center;
+    }
+}
+
+/* Collection Product Cards */
+.collection-item-card .card-img-top {
+    transition: transform 0.2s ease;
+}
+
+.collection-item-card:hover .card-img-top {
+    transform: scale(1.02);
+}
+
+/* Animation for view transitions */
+.collection-view {
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+

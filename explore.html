@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXTALYA - Keşfet</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/explore.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-dark">NEX</span><span class="text-warning">TALYA</span>
+            </a>
+            
+            <div class="search-container mx-auto">
+                <div class="input-group">
+                    <input type="text" class="form-control border-0 bg-light" placeholder="Ara..." aria-label="Ara">
+                    <button class="btn btn-light border-0" type="button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="navbar-nav flex-row">
+                <a class="nav-link p-2 mx-1" href="index.html" title="Anasayfa"><i class="bi bi-house fs-5"></i></a>
+                <a class="nav-link p-2 mx-1 active" href="explore.html" title="Keşfet"><i class="bi bi-compass fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="index.html#createPost" title="Post Oluştur"><i class="bi bi-plus-circle fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="collections.html" title="Koleksiyonlar"><i class="bi bi-collection fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="saved.html" title="Kaydedilenler"><i class="bi bi-heart fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="notifications.html" title="Bildirimler"><i class="bi bi-bell fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="profile.html" title="Profil"><i class="bi bi-person-circle fs-5"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-2 col-md-3 sidebar-container">
+                <div class="sidebar bg-white">
+                    <ul class="nav flex-column p-3">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="index.html">
+                                <i class="bi bi-house me-3"></i>Anasayfa
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link active sidebar-link" href="explore.html">
+                                <i class="bi bi-compass-fill me-3"></i>Keşfet
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="collections.html">
+                                <i class="bi bi-collection me-3"></i>Koleksiyonlar
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="saved.html">
+                                <i class="bi bi-heart me-3"></i>Kaydedilenler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="notifications.html">
+                                <i class="bi bi-bell me-3"></i>Bildirimler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="profile.html">
+                                <i class="bi bi-person me-3"></i>Profilim
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-7 col-md-6 main-content">
+                <div class="container-fluid p-4">
+                    <!-- Categories Section -->
+                    <div class="categories-section mb-5">
+                        <h5 class="mb-4 fw-bold">Kategoriler</h5>
+                        <div class="row g-3">
+                            <div class="col-lg-4 col-md-6">
+                                <div class="category-card p-3 border rounded-3 h-100">
+                                    <div class="d-flex align-items-center">
+                                        <div class="category-info flex-grow-1">
+                                            <h6 class="mb-1 fw-bold">Giyim</h6>
+                                            <small class="text-muted">1250 ürün</small>
+                                        </div>
+                                        <div class="category-icon bg-primary bg-opacity-20 p-3 rounded-3">
+                                            <i class="bi bi-bag text-primary fs-4"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="category-card p-3 border rounded-3 h-100">
+                                    <div class="d-flex align-items-center">
+                                        <div class="category-info flex-grow-1">
+                                            <h6 class="mb-1 fw-bold">Teknoloji</h6>
+                                            <small class="text-muted">890 ürün</small>
+                                        </div>
+                                        <div class="category-icon bg-success bg-opacity-20 p-3 rounded-3">
+                                            <i class="bi bi-phone text-success fs-4"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="category-card p-3 border rounded-3 h-100">
+                                    <div class="d-flex align-items-center">
+                                        <div class="category-info flex-grow-1">
+                                            <h6 class="mb-1 fw-bold">Ev & Yaşam</h6>
+                                            <small class="text-muted">654 ürün</small>
+                                        </div>
+                                        <div class="category-icon bg-info bg-opacity-20 p-3 rounded-3">
+                                            <i class="bi bi-house text-info fs-4"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="category-card p-3 border rounded-3 h-100">
+                                    <div class="d-flex align-items-center">
+                                        <div class="category-info flex-grow-1">
+                                            <h6 class="mb-1 fw-bold">Spor</h6>
+                                            <small class="text-muted">432 ürün</small>
+                                        </div>
+                                        <div class="category-icon bg-warning bg-opacity-20 p-3 rounded-3">
+                                            <i class="bi bi-bicycle text-warning fs-4"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="category-card p-3 border rounded-3 h-100">
+                                    <div class="d-flex align-items-center">
+                                        <div class="category-info flex-grow-1">
+                                            <h6 class="mb-1 fw-bold">Kozmetik</h6>
+                                            <small class="text-muted">321 ürün</small>
+                                        </div>
+                                        <div class="category-icon bg-danger bg-opacity-20 p-3 rounded-3">
+                                            <i class="bi bi-heart text-danger fs-4"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6">
+                                <div class="category-card p-3 border rounded-3 h-100">
+                                    <div class="d-flex align-items-center">
+                                        <div class="category-info flex-grow-1">
+                                            <h6 class="mb-1 fw-bold">Kitap</h6>
+                                            <small class="text-muted">198 ürün</small>
+                                        </div>
+                                        <div class="category-icon bg-secondary bg-opacity-20 p-3 rounded-3">
+                                            <i class="bi bi-book text-secondary fs-4"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <!-- Flash Products Section -->
+                <div class="flash-products-section mb-5">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-lightning-fill text-warning me-2 fs-4"></i>
+                            <h5 class="mb-0 fw-bold">Flaş Fırsatlar</h5>
+                            <span class="badge bg-danger ms-2 pulse">Sınırlı Süre!</span>
+                        </div>
+                        <div class="countdown-timer d-flex align-items-center">
+                            <span class="text-muted me-2">Kalan Süre:</span>
+                            <div class="d-flex align-items-center">
+                                <span class="countdown-digit bg-dark text-white px-2 py-1 rounded me-1" id="hours">12</span>
+                                <span class="text-muted">:</span>
+                                <span class="countdown-digit bg-dark text-white px-2 py-1 rounded mx-1" id="minutes">34</span>
+                                <span class="text-muted">:</span>
+                                <span class="countdown-digit bg-dark text-white px-2 py-1 rounded ms-1" id="seconds">47</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Flash Products Grid -->
+                    <div class="row g-4">
+                        <!-- Flash Product 1 -->
+                        <div class="col-lg-6 col-md-6">
+                            <div class="card product-card flash-product-card h-100">
+                                <div class="position-relative">
+                                    <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" 
+                                         class="card-img-top" alt="Air Max 270" style="height: 200px; object-fit: cover;">
+                                    <span class="badge bg-danger position-absolute top-0 start-0 m-2">%30 İndirim</span>
+                                    <div class="product-actions position-absolute top-0 end-0 m-2">
+                                        <button class="btn btn-light btn-sm rounded-circle me-1 save-btn">
+                                            <i class="bi bi-heart"></i>
+                                        </button>
+                                        <button class="btn btn-light btn-sm rounded-circle share-btn">
+                                            <i class="bi bi-share"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                             alt="User" class="rounded-circle me-2" width="24" height="24">
+                                        <small class="text-muted">@admin</small>
+                                    </div>
+                                    <h6 class="card-title fw-bold mb-2">Air Max 270</h6>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <span class="text-warning fw-bold fs-5 me-2">₺1.539</span>
+                                        <span class="text-muted text-decoration-line-through small">₺2.199</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <div class="d-flex align-items-center">
+                                            <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                <i class="bi bi-heart me-1"></i>45
+                                            </button>
+                                            <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                <i class="bi bi-chat me-1"></i>12
+                                            </button>
+                                            <button class="btn btn-link p-0 interaction-btn">
+                                                <i class="bi bi-arrow-repeat me-1"></i>8
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-warning w-100 fw-bold open-product-detail-btn"
+                                            data-product-id="flash1"
+                                            data-product-title="Air Max 270"
+                                            data-product-price="₺1.539"
+                                            data-product-category="Ayakkabı"
+                                            data-product-brand="Nike"
+                                            data-product-image="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+                                            data-product-description="Rahat ve şık tasarımıyla günlük kullanım için ideal spor ayakkabı. Air Max teknolojisi ile maksimum konfor."
+                                            data-product-likes="45"
+                                            data-product-comments="12">
+                                        İncele
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Flash Product 2 -->
+                        <div class="col-lg-6 col-md-6">
+                            <div class="card product-card flash-product-card h-100">
+                                <div class="position-relative">
+                                    <img src="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop" 
+                                         class="card-img-top" alt="Kablosuz Kulaklık" style="height: 200px; object-fit: cover;">
+                                    <span class="badge bg-danger position-absolute top-0 start-0 m-2">%25 İndirim</span>
+                                    <div class="product-actions position-absolute top-0 end-0 m-2">
+                                        <button class="btn btn-light btn-sm rounded-circle me-1 save-btn">
+                                            <i class="bi bi-heart"></i>
+                                        </button>
+                                        <button class="btn btn-light btn-sm rounded-circle share-btn">
+                                            <i class="bi bi-share"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <div class="d-flex align-items-center mb-2">
+                                        <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                             alt="User" class="rounded-circle me-2" width="24" height="24">
+                                        <small class="text-muted">@sarah_tech</small>
+                                    </div>
+                                    <h6 class="card-title fw-bold mb-2">Kablosuz Kulaklık Pro</h6>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <span class="text-warning fw-bold fs-5 me-2">₺974</span>
+                                        <span class="text-muted text-decoration-line-through small">₺1.299</span>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <div class="d-flex align-items-center">
+                                            <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                <i class="bi bi-heart me-1"></i>78
+                                            </button>
+                                            <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                <i class="bi bi-chat me-1"></i>23
+                                            </button>
+                                            <button class="btn btn-link p-0 interaction-btn">
+                                                <i class="bi bi-arrow-repeat me-1"></i>15
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-warning w-100 fw-bold open-product-detail-btn"
+                                            data-product-id="flash2"
+                                            data-product-title="Kablosuz Kulaklık Pro"
+                                            data-product-price="₺974"
+                                            data-product-category="Elektronik"
+                                            data-product-brand="Sony"
+                                            data-product-image="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+                                            data-product-description="Active Noise Cancelling teknolojisi ve 30 saate kadar pil ömrü sunan premium kulaklık."
+                                            data-product-likes="78"
+                                            data-product-comments="23">
+                                        İncele
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                    <!-- Popular Products Section -->
+                    <div class="popular-products-section mb-5">
+                        <h5 class="mb-4 fw-bold">Popüler Ürünler</h5>
+                        <div class="row g-4" id="popularProductsContainer">
+                            <!-- Product Card 1 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card product-card h-100">
+                                    <div class="card-header bg-white border-0">
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Ezra Gregory</h6>
+                                                <small class="text-muted">@ezragregory • 2 hafta önce</small>
+                                            </div>
+                                            <button class="btn btn-link ms-auto p-0">
+                                                <i class="bi bi-three-dots"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Dizüstü Bilgisayar 15.6 İ5</h5>
+                                        <img src="https://images.pexels.com/photos/205421/pexels-photo-205421.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" 
+                                             alt="Laptop" class="img-fluid rounded mb-3">
+                                        <p class="price-tag fw-bold text-warning fs-5">14.999 ₺</p>
+                                        <p class="text-muted">Intel i5 işlemci, 8GB RAM ve 512GB SSD ile günlük işlemizi hızla yapabilmeniz laptop.</p>
+                                    </div>
+                                    <div class="card-footer bg-white border-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                    <i class="bi bi-heart me-1"></i>1
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn toggle-comments-btn">
+                                                    <i class="bi bi-chat me-1"></i>0
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn repost-btn" data-product-id="laptop-i5">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                </button>
+                                                <button class="btn btn-warning btn-sm open-product-detail-trigger" data-product-id="laptop-i5">
+                                                    İncele
+                                                </button>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-2 interaction-btn">
+                                                    <i class="bi bi-bookmark"></i>
+                                                </button>
+                                                <button class="btn btn-link p-0 interaction-btn">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Comments Section -->
+                                        <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3">
+                                            <div class="add-comment mb-3">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" placeholder="Yorum ekle...">
+                                                    <button class="btn btn-warning" type="button">
+                                                        <i class="bi bi-send"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="comments-list">
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">john_doe</small>
+                                                        <small class="text-muted ms-2">Harika bir ürün!</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Product Card 2 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card product-card h-100">
+                                    <div class="card-header bg-white border-0">
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Charles Shea</h6>
+                                                <small class="text-muted">@charlesshea • 2 hafta önce</small>
+                                            </div>
+                                            <button class="btn btn-link ms-auto p-0">
+                                                <i class="bi bi-three-dots"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Ultra HD 4K Televizyon 50"</h5>
+                                        <img src="https://images.pexels.com/photos/1201993/pexels-photo-1201993.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" 
+                                             alt="TV" class="img-fluid rounded mb-3">
+                                        <p class="price-tag fw-bold text-warning fs-5">8.499 ₺</p>
+                                        <p class="text-muted">4K çözünürlük, HDR desteği ve dahili uygulumalarla eğlence deneyimini artıran televizyon.</p>
+                                    </div>
+                                    <div class="card-footer bg-white border-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                    <i class="bi bi-heart me-1"></i>1
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn toggle-comments-btn">
+                                                    <i class="bi bi-chat me-1"></i>0
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn repost-btn" data-product-id="tv-4k">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                </button>
+                                                <button class="btn btn-warning btn-sm open-product-detail-trigger" data-product-id="tv-4k">
+                                                    İncele
+                                                </button>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-2 interaction-btn">
+                                                    <i class="bi bi-bookmark"></i>
+                                                </button>
+                                                <button class="btn btn-link p-0 interaction-btn">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Comments Section -->
+                                        <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3">
+                                            <div class="add-comment mb-3">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" placeholder="Yorum ekle...">
+                                                    <button class="btn btn-warning" type="button">
+                                                        <i class="bi bi-send"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="comments-list">
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">sarah_j</small>
+                                                        <small class="text-muted ms-2">Görüntü kalitesi muhteşem!</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Product Card 3 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card product-card h-100">
+                                    <div class="card-header bg-white border-0">
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Sarah Johnson</h6>
+                                                <small class="text-muted">@sarahjohnson • 3 gün önce</small>
+                                            </div>
+                                            <button class="btn btn-link ms-auto p-0">
+                                                <i class="bi bi-three-dots"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Kablosuz Kulaklık Pro</h5>
+                                        <img src="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" 
+                                             alt="Headphones" class="img-fluid rounded mb-3">
+                                        <p class="price-tag fw-bold text-warning fs-5">1.299 ₺</p>
+                                        <p class="text-muted">Active Noise Cancelling teknolojisi ve 30 saate kadar pil ömrü sunan premium kulaklık.</p>
+                                    </div>
+                                    <div class="card-footer bg-white border-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                    <i class="bi bi-heart me-1"></i>5
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn toggle-comments-btn">
+                                                    <i class="bi bi-chat me-1"></i>2
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn repost-btn" data-product-id="headphones-pro">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                </button>
+                                                <button class="btn btn-warning btn-sm open-product-detail-trigger" data-product-id="headphones-pro">
+                                                    İncele
+                                                </button>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-2 interaction-btn">
+                                                    <i class="bi bi-bookmark"></i>
+                                                </button>
+                                                <button class="btn btn-link p-0 interaction-btn">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Comments Section -->
+                                        <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3">
+                                            <div class="add-comment mb-3">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" placeholder="Yorum ekle...">
+                                                    <button class="btn btn-warning" type="button">
+                                                        <i class="bi bi-send"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="comments-list">
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">mike_c</small>
+                                                        <small class="text-muted ms-2">Ses kalitesi mükemmel!</small>
+                                                    </div>
+                                                </div>
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">alex_k</small>
+                                                        <small class="text-muted ms-2">Pil ömrü gerçekten uzun</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Product Card 4 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card product-card h-100">
+                                    <div class="card-header bg-white border-0">
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Mike Chen</h6>
+                                                <small class="text-muted">@mikechen • 1 hafta önce</small>
+                                            </div>
+                                            <button class="btn btn-link ms-auto p-0">
+                                                <i class="bi bi-three-dots"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Akıllı Saat Series 8</h5>
+                                        <img src="https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" 
+                                             alt="Smartwatch" class="img-fluid rounded mb-3">
+                                        <p class="price-tag fw-bold text-warning fs-5">3.999 ₺</p>
+                                        <p class="text-muted">Sağlık takibi, GPS navigasyon ve su geçirmez tasarım ile günlük hayatınızın partneri.</p>
+                                    </div>
+                                    <div class="card-footer bg-white border-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                    <i class="bi bi-heart me-1"></i>3
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn toggle-comments-btn">
+                                                    <i class="bi bi-chat me-1"></i>1
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn repost-btn" data-product-id="smartwatch-8">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                </button>
+                                                <button class="btn btn-warning btn-sm open-product-detail-trigger" data-product-id="smartwatch-8">
+                                                    İncele
+                                                </button>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-2 interaction-btn">
+                                                    <i class="bi bi-bookmark"></i>
+                                                </button>
+                                                <button class="btn btn-link p-0 interaction-btn">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Comments Section -->
+                                        <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3">
+                                            <div class="add-comment mb-3">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" placeholder="Yorum ekle...">
+                                                    <button class="btn btn-warning" type="button">
+                                                        <i class="bi bi-send"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="comments-list">
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">lisa_m</small>
+                                                        <small class="text-muted ms-2">Sağlık özellikleri harika!</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Load More Button for Popular Products -->
+                        <div class="text-center mt-4">
+                            <button class="btn btn-warning btn-load-more" id="loadMorePopular">Devamını Gör</button>
+                        </div>
+                    </div>
+
+                    <!-- Flash Products Section -->
+                    <div class="flash-products-section mb-5">
+                        <h5 class="mb-4 fw-bold">
+                            <i class="bi bi-lightning-fill text-warning me-2"></i>Flash Ürünler
+                        </h5>
+                        <div class="row g-4" id="flashProductsContainer">
+                            <!-- Flash Product Card 1 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card product-card h-100 border-warning">
+                                    <div class="card-header bg-white border-0">
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Tech Store</h6>
+                                                <small class="text-muted">@techstore • 1 saat önce</small>
+                                            </div>
+                                            <span class="badge bg-warning text-dark ms-auto">FLASH</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Gaming Klavye RGB</h5>
+                                        <img src="https://images.pexels.com/photos/2115256/pexels-photo-2115256.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" 
+                                             alt="Gaming Keyboard" class="img-fluid rounded mb-3">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <p class="price-tag fw-bold text-warning fs-5 mb-0 me-3">299 ₺</p>
+                                            <small class="text-muted text-decoration-line-through">499 ₺</small>
+                                            <span class="badge bg-danger ms-2">%40 İndirim</span>
+                                        </div>
+                                        <p class="text-muted">Mekanik anahtarlar ve RGB aydınlatma ile oyun deneyiminizi artırın.</p>
+                                    </div>
+                                    <div class="card-footer bg-white border-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                    <i class="bi bi-heart me-1"></i>12
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn toggle-comments-btn">
+                                                    <i class="bi bi-chat me-1"></i>5
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn repost-btn" data-product-id="gaming-keyboard">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                </button>
+                                                <button class="btn btn-warning btn-sm open-product-detail-trigger" data-product-id="gaming-keyboard">
+                                                    İncele
+                                                </button>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-2 interaction-btn">
+                                                    <i class="bi bi-bookmark"></i>
+                                                </button>
+                                                <button class="btn btn-link p-0 interaction-btn">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Comments Section -->
+                                        <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3">
+                                            <div class="add-comment mb-3">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" placeholder="Yorum ekle...">
+                                                    <button class="btn btn-warning" type="button">
+                                                        <i class="bi bi-send"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="comments-list">
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">gamer_pro</small>
+                                                        <small class="text-muted ms-2">Harika fiyat!</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Flash Product Card 2 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card product-card h-100 border-warning">
+                                    <div class="card-header bg-white border-0">
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Fashion Hub</h6>
+                                                <small class="text-muted">@fashionhub • 30 dk önce</small>
+                                            </div>
+                                            <span class="badge bg-warning text-dark ms-auto">FLASH</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Spor Ayakkabı Air Max</h5>
+                                        <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" 
+                                             alt="Sneakers" class="img-fluid rounded mb-3">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <p class="price-tag fw-bold text-warning fs-5 mb-0 me-3">899 ₺</p>
+                                            <small class="text-muted text-decoration-line-through">1.299 ₺</small>
+                                            <span class="badge bg-danger ms-2">%31 İndirim</span>
+                                        </div>
+                                        <p class="text-muted">Rahat ve şık tasarım ile günlük kullanım için ideal spor ayakkabı.</p>
+                                    </div>
+                                    <div class="card-footer bg-white border-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                    <i class="bi bi-heart me-1"></i>8
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn toggle-comments-btn">
+                                                    <i class="bi bi-chat me-1"></i>3
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn repost-btn" data-product-id="air-max-flash">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                </button>
+                                                <button class="btn btn-warning btn-sm open-product-detail-trigger" data-product-id="air-max-flash">
+                                                    İncele
+                                                </button>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-2 interaction-btn">
+                                                    <i class="bi bi-bookmark"></i>
+                                                </button>
+                                                <button class="btn btn-link p-0 interaction-btn">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Comments Section -->
+                                        <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3">
+                                            <div class="add-comment mb-3">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" placeholder="Yorum ekle...">
+                                                    <button class="btn btn-warning" type="button">
+                                                        <i class="bi bi-send"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="comments-list">
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">sneaker_fan</small>
+                                                        <small class="text-muted ms-2">Süper indirim!</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Flash Product Card 3 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card product-card h-100 border-warning">
+                                    <div class="card-header bg-white border-0">
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Home Decor</h6>
+                                                <small class="text-muted">@homedecor • 45 dk önce</small>
+                                            </div>
+                                            <span class="badge bg-warning text-dark ms-auto">FLASH</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">LED Masa Lambası</h5>
+                                        <img src="https://images.pexels.com/photos/1112598/pexels-photo-1112598.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" 
+                                             alt="Desk Lamp" class="img-fluid rounded mb-3">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <p class="price-tag fw-bold text-warning fs-5 mb-0 me-3">149 ₺</p>
+                                            <small class="text-muted text-decoration-line-through">249 ₺</small>
+                                            <span class="badge bg-danger ms-2">%40 İndirim</span>
+                                        </div>
+                                        <p class="text-muted">Ayarlanabilir parlaklık ve modern tasarım ile çalışma alanınızı aydınlatın.</p>
+                                    </div>
+                                    <div class="card-footer bg-white border-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                    <i class="bi bi-heart me-1"></i>6
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn toggle-comments-btn">
+                                                    <i class="bi bi-chat me-1"></i>2
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn repost-btn" data-product-id="led-lamp">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                </button>
+                                                <button class="btn btn-warning btn-sm open-product-detail-trigger" data-product-id="led-lamp">
+                                                    İncele
+                                                </button>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-2 interaction-btn">
+                                                    <i class="bi bi-bookmark"></i>
+                                                </button>
+                                                <button class="btn btn-link p-0 interaction-btn">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Comments Section -->
+                                        <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3">
+                                            <div class="add-comment mb-3">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" placeholder="Yorum ekle...">
+                                                    <button class="btn btn-warning" type="button">
+                                                        <i class="bi bi-send"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="comments-list">
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">office_worker</small>
+                                                        <small class="text-muted ms-2">Çok pratik!</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Flash Product Card 4 -->
+                            <div class="col-lg-6 col-md-12">
+                                <div class="card product-card h-100 border-warning">
+                                    <div class="card-header bg-white border-0">
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                                                 alt="Profile" class="rounded-circle me-3" width="40" height="40">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold">Mobile World</h6>
+                                                <small class="text-muted">@mobileworld • 2 saat önce</small>
+                                            </div>
+                                            <span class="badge bg-warning text-dark ms-auto">FLASH</span>
+                                        </div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title">Kablosuz Şarj Aleti</h5>
+                                        <img src="https://images.pexels.com/photos/4219654/pexels-photo-4219654.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop" 
+                                             alt="Wireless Charger" class="img-fluid rounded mb-3">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <p class="price-tag fw-bold text-warning fs-5 mb-0 me-3">99 ₺</p>
+                                            <small class="text-muted text-decoration-line-through">179 ₺</small>
+                                            <span class="badge bg-danger ms-2">%45 İndirim</span>
+                                        </div>
+                                        <p class="text-muted">Hızlı şarj teknolojisi ile telefonunuzu kablosuz olarak şarj edin.</p>
+                                    </div>
+                                    <div class="card-footer bg-white border-0">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-3 interaction-btn">
+                                                    <i class="bi bi-heart me-1"></i>15
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn toggle-comments-btn">
+                                                    <i class="bi bi-chat me-1"></i>7
+                                                </button>
+                                                <button class="btn btn-link p-0 me-3 interaction-btn repost-btn" data-product-id="wireless-charger">
+                                                    <i class="bi bi-arrow-repeat me-1"></i>
+                                                </button>
+                                                <button class="btn btn-warning btn-sm open-product-detail-trigger" data-product-id="wireless-charger">
+                                                    İncele
+                                                </button>
+                                            </div>
+                                            <div class="d-flex align-items-center">
+                                                <button class="btn btn-link p-0 me-2 interaction-btn">
+                                                    <i class="bi bi-bookmark"></i>
+                                                </button>
+                                                <button class="btn btn-link p-0 interaction-btn">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Comments Section -->
+                                        <div class="comments-section d-none mt-3 pt-3 border-top bg-light rounded p-3">
+                                            <div class="add-comment mb-3">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" placeholder="Yorum ekle...">
+                                                    <button class="btn btn-warning" type="button">
+                                                        <i class="bi bi-send"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                            <div class="comments-list">
+                                                <div class="comment-item d-flex mb-2">
+                                                    <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=30&h=30&fit=crop" 
+                                                         alt="User" class="rounded-circle me-2" width="30" height="30">
+                                                    <div>
+                                                        <small class="fw-bold">tech_lover</small>
+                                                        <small class="text-muted ms-2">Çok hızlı şarj ediyor!</small>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Load More Button for Flash Products -->
+                        <div class="text-center mt-4">
+                            <button class="btn btn-warning btn-load-more" id="loadMoreFlash">Devamını Gör</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-3 col-md-3 right-sidebar">
+                <div class="container-fluid p-4">
+                    <!-- Trend Aramalar -->
+                    <div class="card suggestion-card">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">
+                                <i class="bi bi-fire text-danger me-2"></i>Trend Aramalar
+                            </h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="trend-search-item d-flex justify-content-between align-items-center mb-3 p-2 rounded">
+                                <div class="d-flex align-items-center">
+                                    <span class="badge bg-warning text-dark rounded-circle me-3 fw-bold" style="width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;">1</span>
+                                    <span class="fw-bold">iPhone 15</span>
+                                </div>
+                                <small class="text-muted">2.4K</small>
+                            </div>
+                            <div class="trend-search-item d-flex justify-content-between align-items-center mb-3 p-2 rounded">
+                                <div class="d-flex align-items-center">
+                                    <span class="badge bg-warning text-dark rounded-circle me-3 fw-bold" style="width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;">2</span>
+                                    <span class="fw-bold">Air Max</span>
+                                </div>
+                                <small class="text-muted">1.8K</small>
+                            </div>
+                            <div class="trend-search-item d-flex justify-content-between align-items-center mb-3 p-2 rounded">
+                                <div class="d-flex align-items-center">
+                                    <span class="badge bg-warning text-dark rounded-circle me-3 fw-bold" style="width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;">3</span>
+                                    <span class="fw-bold">MacBook</span>
+                                </div>
+                                <small class="text-muted">1.2K</small>
+                            </div>
+                            <div class="trend-search-item d-flex justify-content-between align-items-center mb-3 p-2 rounded">
+                                <div class="d-flex align-items-center">
+                                    <span class="badge bg-warning text-dark rounded-circle me-3 fw-bold" style="width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;">4</span>
+                                    <span class="fw-bold">Gaming Chair</span>
+                                </div>
+                                <small class="text-muted">956</small>
+                            </div>
+                            <div class="trend-search-item d-flex justify-content-between align-items-center p-2 rounded">
+                                <div class="d-flex align-items-center">
+                                    <span class="badge bg-warning text-dark rounded-circle me-3 fw-bold" style="width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;">5</span>
+                                    <span class="fw-bold">Wireless Earbuds</span>
+                                </div>
+                                <small class="text-muted">743</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fiyat Aralığı -->
+                    <div class="card suggestion-card mt-4">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">
+                                <i class="bi bi-tag text-warning me-2"></i>Fiyat Aralığı
+                            </h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="price1">
+                                <label class="form-check-label d-flex justify-content-between w-100" for="price1">
+                                    <span>₺0 - ₺100</span>
+                                    <small class="text-muted">(234)</small>
+                                </label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="price2">
+                                <label class="form-check-label d-flex justify-content-between w-100" for="price2">
+                                    <span>₺100 - ₺500</span>
+                                    <small class="text-muted">(567)</small>
+                                </label>
+                            </div>
+                            <div class="form-check mb-2">
+                                <input class="form-check-input" type="checkbox" id="price3" checked>
+                                <label class="form-check-label d-flex justify-content-between w-100" for="price3">
+                                    <span>₺500 - ₺1.000</span>
+                                    <small class="text-muted">(432)</small>
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="price4">
+                                <label class="form-check-label d-flex justify-content-between w-100" for="price4">
+                                    <span>₺1.000+</span>
+                                    <small class="text-muted">(189)</small>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Top İncelemeciler -->
+                    <div class="card suggestion-card mt-4">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">
+                                <i class="bi bi-star text-success me-2"></i>Top İncelemeciler
+                            </h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <div class="d-flex align-items-center">
+                                    <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                         alt="User" class="rounded-circle me-3" width="40" height="40">
+                                    <div>
+                                        <h6 class="mb-0 fw-bold small">abdullah balkıçı</h6>
+                                        <small class="text-muted">156 inceleme</small>
+                                    </div>
+                                </div>
+                                <button class="btn btn-outline-primary btn-sm">Takip Et</button>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between mb-3">
+                                <div class="d-flex align-items-center">
+                                    <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                         alt="User" class="rounded-circle me-3" width="40" height="40">
+                                    <div>
+                                        <h6 class="mb-0 fw-bold small">Sarah Johnson</h6>
+                                        <small class="text-muted">142 inceleme</small>
+                                    </div>
+                                </div>
+                                <button class="btn btn-primary btn-sm">Takip Ediliyor</button>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                         alt="User" class="rounded-circle me-3" width="40" height="40">
+                                    <div>
+                                        <h6 class="mb-0 fw-bold small">Mehmet Demir</h6>
+                                        <small class="text-muted">98 inceleme</small>
+                                    </div>
+                                </div>
+                                <button class="btn btn-outline-primary btn-sm">Takip Et</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="modal fade" id="productDetailModal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div class="d-flex align-items-center">
+                        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=50&h=50&fit=crop" 
+                             alt="Profile" class="rounded-circle me-3" width="40" height="40" id="modalUserImage">
+                        <div>
+                            <h6 class="mb-0 fw-bold" id="modalUserName">abdullah balkıçı</h6>
+                            <small class="text-muted" id="modalUserHandle">@admin</small>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img id="productDetailImage" src="" alt="Product" class="img-fluid rounded" style="width: 100%; height: 300px; object-fit: cover;">
+                            
+                            <!-- Product Info Box -->
+                            <div class="d-flex flex-column h-100">
+                                <div class="mb-3">
+                                    <small class="text-muted" id="productCategory">Kategori</small>
+                                    <p class="text-muted mb-1" id="productBrand">Marka</p>
+                                    <h4 class="text-warning fw-bold mb-0" id="productPrice">₺0</h4>
+                                </div>
+                                
+                                <div class="flex-grow-1">
+                                    <p id="productDetailDescription" class="text-muted mb-3">Ürün açıklaması...</p>
+                                    
+                                    <div class="mb-3">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span id="productFeature1">Özellik 1</span>
+                                        </div>
+                                        <div class="d-flex align-items-center">
+                                            <i class="bi bi-check-circle-fill text-success me-2"></i>
+                                            <span id="productFeature2">Özellik 2</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="d-flex align-items-center justify-content-between mt-auto">
+                                    <div class="d-flex align-items-center">
+                                        <button class="btn btn-link p-0 me-3 interaction-btn like-btn">
+                                            <i class="bi bi-heart me-1"></i><span id="productLikes">0</span>
+                                        </button>
+                                        <button class="btn btn-link p-0 me-3 interaction-btn toggle-product-comments-btn">
+                                            <i class="bi bi-chat me-1"></i><span id="productComments">0</span>
+                                        </button>
+                                    </div>
+                                    <div class="d-flex align-items-center">
+                                        <button class="btn btn-link p-0 me-2 interaction-btn save-btn">
+                                            <i class="bi bi-bookmark"></i>
+                                        </button>
+                                        <button class="btn btn-link p-0 interaction-btn">
+                                            <i class="bi bi-share"></i>
+                                        </button>
+                                        <button class="btn btn-link p-0 ms-2 interaction-btn">
+                                            <i class="bi bi-box-arrow-up-right"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Interaction Buttons -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-3 interaction-btn">
+                                        <i class="bi bi-heart me-1"></i><span id="productLikes">2</span>
+                                    </button>
+                                    <button class="btn btn-link p-0 me-3 interaction-btn" onclick="toggleProductComments()">
+                                        <i class="bi bi-chat me-1"></i><span id="productComments">4</span>
+                                    </button>
+                                </div>
+                                <div class="d-flex align-items-center">
+                                    <button class="btn btn-link p-0 me-2 interaction-btn">
+                                        <i class="bi bi-bookmark"></i>
+                                    </button>
+                                    <button class="btn btn-link p-0 interaction-btn">
+                                        <i class="bi bi-share"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <div class="d-flex align-items-center mb-3">
+                                <h4 class="mb-0" id="productDetailTitle">Air Max 270</h4>
+                                <a href="#" class="ms-2 text-decoration-none">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                </a>
+                            </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Repost Modal -->
+    <div class="modal fade" id="repostModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Repost</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <textarea class="form-control" rows="3" placeholder="Ne düşünüyorsun?" id="repostComment"></textarea>
+                    </div>
+                    
+                    <!-- Product Preview Card -->
+                    <div class="repost-product-preview border rounded p-3 bg-light">
+                        <div class="d-flex">
+                            <img src="" alt="Product" class="rounded me-3" width="80" height="80" id="repostProductImage">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-1" id="repostProductTitle">Air Max 270</h6>
+                                <div class="text-muted mb-1" id="repostProductBrand">Nike</div>
+                                <div class="fw-bold text-warning" id="repostProductPrice">₺2.199</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">İptal</button>
+                    <button type="button" class="btn btn-warning" id="shareRepostBtn">Paylaş</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5">
+        <div class="container">
+            <div class="row py-4">
+                <div class="col-12 text-center">
+                    <div class="footer-links mb-3">
+                        <a href="#" class="text-muted me-3 text-decoration-none">Hakkında</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Yardım</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İş Fırsatları</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Gizlilik</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Koşul</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İçerikler</a>
+                        <a href="#" class="text-muted text-decoration-none">Kurallar</a>
+                    </div>
+                    <small class="text-muted">© 2025 Nextalya</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/explore.js"></script>
+</body>
+</html>

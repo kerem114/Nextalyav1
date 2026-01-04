@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXTALYA - Birlikte Alışveriş, Birlikte Değerlendir</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="assets/css/landing.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <span class="text-dark">NEX</span><span class="text-warning">TALYA</span>
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Özellikler</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#how-it-works">Nasıl Çalışır</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#community">Topluluk</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link" href="index.html">Ana Sayfa</a>
+                    </li>
+                    <li class="nav-item me-3">
+                        <a class="nav-link" href="auth.html">Giriş Yap</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-warning px-4 py-2 rounded-pill fw-bold" href="auth.html?mode=register">Başla</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            Birlikte Alışveriş,<br>
+                            <span class="text-warning">Birlikte Değerlendir</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            NEXTALYA ile harika ürünleri keşfet, deneyimlerini paylaş ve dünya çapında alışveriş severlerle bağlantı kur.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="auth.html?mode=register" class="btn btn-warning btn-lg px-5 py-3 rounded-pill fw-bold me-3">
+                                Topluluğa Katıl
+                            </a>
+                            <a href="#how-it-works" class="btn btn-outline-dark btn-lg px-5 py-3 rounded-pill fw-bold">
+                                Nasıl Çalışır?
+                            </a>
+                        </div>
+                        <div class="hero-stats mt-5">
+                            <div class="row">
+                                <div class="col-4">
+                                    <div class="stat-item">
+                                        <h3 class="stat-number">50K+</h3>
+                                        <p class="stat-label">Aktif Kullanıcı</p>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="stat-item">
+                                        <h3 class="stat-number">1M+</h3>
+                                        <p class="stat-label">Ürün İncelemesi</p>
+                                    </div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="stat-item">
+                                        <h3 class="stat-number">25K+</h3>
+                                        <p class="stat-label">Günlük Paylaşım</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="app-interface">
+                                    <!-- Simulated App Interface -->
+                                    <div class="app-header">
+                                        <div class="d-flex align-items-center justify-content-between p-3">
+                                            <h6 class="mb-0 fw-bold">NEXTALYA</h6>
+                                            <div class="d-flex gap-2">
+                                                <i class="bi bi-search"></i>
+                                                <i class="bi bi-bell"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="app-content p-3">
+                                        <div class="product-card mb-3">
+                                            <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" 
+                                                 alt="Product" class="w-100 rounded">
+                                            <div class="p-2">
+                                                <h6 class="mb-1">Air Max 270</h6>
+                                                <p class="text-muted small mb-2">Nike</p>
+                                                <div class="d-flex justify-content-between align-items-center">
+                                                    <span class="fw-bold text-warning">₺2.199</span>
+                                                    <div class="d-flex gap-2">
+                                                        <i class="bi bi-heart"></i>
+                                                        <i class="bi bi-chat"></i>
+                                                        <i class="bi bi-share"></i>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="user-avatars d-flex gap-2 mb-3">
+                                            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                                 class="rounded-circle" width="40" height="40">
+                                            <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                                 class="rounded-circle" width="40" height="40">
+                                            <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=40&h=40&fit=crop" 
+                                                 class="rounded-circle" width="40" height="40">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-cards">
+                            <div class="floating-card card-1">
+                                <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&fit=crop" 
+                                     alt="Fashion" class="w-100 rounded">
+                            </div>
+                            <div class="floating-card card-2">
+                                <img src="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&fit=crop" 
+                                     alt="Electronics" class="w-100 rounded">
+                            </div>
+                            <div class="floating-card card-3">
+                                <img src="https://images.pexels.com/photos/6045328/pexels-photo-6045328.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&fit=crop" 
+                                     alt="Home" class="w-100 rounded">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Neden İnsanlar NEXTALYA'yı Seviyor?</h2>
+                <p class="section-subtitle">Keşfetmek, bağlantı kurmak ve alışveriş yapmak için merkeziniz</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-people-fill"></i>
+                        </div>
+                        <h4>Gerçek İnsanlardan Gerçek İncelemeler</h4>
+                        <p>Gerçek alışveriş severlerden güvenilir incelemeler al. Topluluğumuzun deneyimlerine güven.</p>
+                        <a href="#" class="feature-link">Daha Fazla Keşfet <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <h4>Her Yerde, Her Zaman Alışveriş</h4>
+                        <p>NEXTALYA yaşam tarzına uygun - istediğin yerde alışveriş yap, akıllı öneriler al.</p>
+                        <a href="#" class="feature-link">Daha Fazla Keşfet <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-heart-fill"></i>
+                        </div>
+                        <h4>Sevdiğin Ürünleri Keşfet</h4>
+                        <p>Tarzına ve ihtiyaçlarına uygun kişiselleştirilmiş ürün önerileri keşfet.</p>
+                        <a href="#" class="feature-link">Daha Fazla Keşfet <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Nasıl Çalışır?</h2>
+                <p class="section-subtitle">3 basit adımda NEXTALYA deneyimini yaşa</p>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Keşfet & Bağlan</h4>
+                            <p>Binlerce ürünü keşfet, benzer zevklere sahip insanlarla bağlantı kur ve ilham al.</p>
+                        </div>
+                        <div class="step-visual">
+                            <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" 
+                                 alt="Discover" class="w-100 rounded">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Paylaş & Değerlendir</h4>
+                            <p>Deneyimlerini paylaş, ürünleri değerlendir ve topluluğa katkıda bulun.</p>
+                        </div>
+                        <div class="step-visual">
+                            <img src="https://images.pexels.com/photos/3587478/pexels-photo-3587478.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" 
+                                 alt="Share" class="w-100 rounded">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Akıllı Alışveriş</h4>
+                            <p>Kişiselleştirilmiş öneriler al, en iyi fırsatları yakala ve bilinçli alışveriş yap.</p>
+                        </div>
+                        <div class="step-visual">
+                            <img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" 
+                                 alt="Shop" class="w-100 rounded">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="community-content">
+                        <h2 class="section-title">Mobil Uygulamayla Daha Güçlü</h2>
+                        <p class="section-subtitle">
+                            NEXTALYA mobilde daha güçlü - yaratıcılarla bağlan, trendleri takip et ve 
+                            en çok beğenilen ürünleri gerçek zamanlı alışveriş yap. Kişiselleştirilmiş, sosyal, kesintisiz.
+                        </p>
+                        <div class="app-features">
+                            <div class="app-feature">
+                                <i class="bi bi-lightning-fill"></i>
+                                <span>Anlık bildirimler</span>
+                            </div>
+                            <div class="app-feature">
+                                <i class="bi bi-camera-fill"></i>
+                                <span>Kolay ürün paylaşımı</span>
+                            </div>
+                            <div class="app-feature">
+                                <i class="bi bi-heart-fill"></i>
+                                <span>Kişiselleştirilmiş öneriler</span>
+                            </div>
+                        </div>
+                        <div class="app-download-buttons">
+                            <a href="#" class="btn btn-dark btn-lg me-3">
+                                <i class="bi bi-apple me-2"></i>App Store
+                            </a>
+                            <a href="#" class="btn btn-success btn-lg">
+                                <i class="bi bi-google-play me-2"></i>Google Play
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="community-visual">
+                        <div class="app-showcase">
+                            <div class="phone-frame">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=300&h=600&fit=crop" 
+                                     alt="App Screenshot" class="w-100">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2 class="cta-title">Alışveriş Deneyimini Dönüştürmeye Hazır mısın?</h2>
+                <p class="cta-subtitle">
+                    Binlerce kullanıcının güvendiği platformda sen de yerini al. 
+                    Ücretsiz hesap oluştur ve keşfetmeye başla!
+                </p>
+                <div class="cta-actions">
+                    <a href="auth.html?mode=register" class="btn btn-warning btn-lg px-5 py-3 rounded-pill fw-bold me-3">
+                        Ücretsiz Başla
+                    </a>
+                    <a href="index.html" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill fw-bold">
+                        Platformu İncele
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <h4 class="fw-bold mb-3">
+                            <span class="text-dark">NEX</span><span class="text-warning">TALYA</span>
+                        </h4>
+                        <p class="text-muted">
+                            Alışveriş deneyimini sosyalleştiren, güvenilir incelemeleri bir araya getiren platform.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-links">
+                        <h6 class="fw-bold mb-3">Platform</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-muted">Nasıl Çalışır</a></li>
+                            <li><a href="#" class="text-muted">Özellikler</a></li>
+                            <li><a href="#" class="text-muted">Fiyatlandırma</a></li>
+                            <li><a href="#" class="text-muted">İş Ortaklığı</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-links">
+                        <h6 class="fw-bold mb-3">Topluluk</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-muted">Blog</a></li>
+                            <li><a href="#" class="text-muted">Etkinlikler</a></li>
+                            <li><a href="#" class="text-muted">Yardım Merkezi</a></li>
+                            <li><a href="#" class="text-muted">İletişim</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-links">
+                        <h6 class="fw-bold mb-3">Yasal</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-muted">Gizlilik Politikası</a></li>
+                            <li><a href="#" class="text-muted">Kullanım Koşulları</a></li>
+                            <li><a href="#" class="text-muted">Çerez Politikası</a></li>
+                            <li><a href="#" class="text-muted">KVKK</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="footer-links">
+                        <h6 class="fw-bold mb-3">İndir</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-muted">iOS Uygulaması</a></li>
+                            <li><a href="#" class="text-muted">Android Uygulaması</a></li>
+                            <li><a href="#" class="text-muted">Masaüstü</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">© 2025 NEXTALYA. Tüm hakları saklıdır.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="text-muted mb-0">Türkiye'de ❤️ ile yapıldı</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/landing.js"></script>
+</body>
+</html>

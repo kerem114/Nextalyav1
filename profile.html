@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXTALYA - Profil</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/profile.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="text-dark">NEX</span><span class="text-warning">TALYA</span>
+            </a>
+            
+            <div class="search-container mx-auto">
+                <div class="input-group">
+                    <input type="text" class="form-control border-0 bg-light" placeholder="Ara..." aria-label="Ara">
+                    <button class="btn btn-light border-0" type="button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="navbar-nav flex-row">
+                <a class="nav-link p-2 mx-1" href="index.html" title="Anasayfa"><i class="bi bi-house fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="explore.html" title="Keşfet"><i class="bi bi-compass fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="index.html#createPost" title="Post Oluştur"><i class="bi bi-plus-circle fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="collections.html" title="Koleksiyonlar"><i class="bi bi-collection fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="saved.html" title="Kaydedilenler"><i class="bi bi-heart fs-5"></i></a>
+                <a class="nav-link p-2 mx-1" href="notifications.html" title="Bildirimler"><i class="bi bi-bell fs-5"></i></a>
+                <a class="nav-link p-2 mx-1 active" href="profile.html" title="Profil"><i class="bi bi-person-circle fs-5"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-2 col-md-3 sidebar-container">
+                <div class="sidebar bg-white">
+                    <ul class="nav flex-column p-3">
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="index.html">
+                                <i class="bi bi-house me-3"></i>Anasayfa
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="explore.html">
+                                <i class="bi bi-compass me-3"></i>Keşfet
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="collections.html">
+                                <i class="bi bi-collection me-3"></i>Koleksiyonlar
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="saved.html">
+                                <i class="bi bi-heart me-3"></i>Kaydedilenler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link sidebar-link" href="notifications.html">
+                                <i class="bi bi-bell me-3"></i>Bildirimler
+                            </a>
+                        </li>
+                        <li class="nav-item mb-2">
+                            <a class="nav-link active sidebar-link" href="profile.html">
+                                <i class="bi bi-person-fill me-3"></i>Profilim
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-7 col-md-6 main-content">
+                <!-- Profile Header -->
+                <div class="profile-cover-section">
+                    <div class="cover-photo-container bg-gradient position-relative">
+                        <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=1200&h=300&fit=crop" 
+                             alt="Cover Photo" class="cover-photo w-100">
+                        <div class="cover-photo-overlay">
+                            <button class="btn btn-warning cover-edit-btn" data-bs-toggle="modal" data-bs-target="#editProfileModal">
+                                <i class="bi bi-camera me-2"></i>Kapak Fotoğrafını Değiştir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Info -->
+                <div class="profile-info-section bg-white">
+                    <div class="container-fluid p-4">
+                        <div class="row">
+                            <div class="col-md-3 text-center">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&fit=crop" 
+                                     alt="Profile" class="profile-avatar">
+                            </div>
+                            <div class="col-md-6 profile-details">
+                                <h2 class="fw-bold mb-1">Derya Yılmaz</h2>
+                                <p class="text-muted mb-3">@admin</p>
+                                <p class="profile-bio mb-3">
+                                    Teknoloji tutkunu, ürün incelemecisi ve alışveriş rehberi. En iyi ürünleri keşfetmek ve paylaşmak için buradayım! 🛍️✨
+                                </p>
+                                <div class="profile-stats d-flex gap-4 mb-3">
+                                    <span><strong>156</strong> Gönderi</span>
+                                    <span><strong>1.2K</strong> Takipçi</span>
+                                    <span><strong>890</strong> Takip</span>
+                                    <span><strong>45</strong> Beğeni</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 profile-actions text-end">
+                                <div class="d-flex flex-column gap-2">
+                                    <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#editProfileModal">
+                                        <i class="bi bi-pencil me-2"></i>Profili Düzenle
+                                    </button>
+                                    <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#businessAccountModal">
+                                        <i class="bi bi-briefcase me-2"></i>İşletme Hesabına Geç
+                                    </button>
+                                    <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#settingsModal">
+                                        <i class="bi bi-gear me-2"></i>Ayarlar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Navigation -->
+                <div class="profile-nav-section bg-white sticky-top border-bottom">
+                    <div class="container-fluid px-4">
+                        <div class="d-flex justify-content-center">
+                            <button class="profile-tab active" data-tab="posts">
+                                <i class="bi bi-grid-3x3 me-2"></i>Gönderiler
+                            </button>
+                            <button class="profile-tab" data-tab="reposts">
+                                <i class="bi bi-arrow-repeat me-2"></i>Repostlar
+                            </button>
+                            <button class="profile-tab" data-tab="collections">
+                                <i class="bi bi-collection me-2"></i>Koleksiyonlar
+                            </button>
+                            <!-- Business Account Products Tab (Hidden by default) -->
+                            <button class="profile-tab d-none" data-tab="products" id="productsTabBtn">
+                                <i class="bi bi-box me-2"></i>Ürünlerim
+                            </button>
+                            <button class="profile-tab" data-tab="saved">
+                                <i class="bi bi-heart me-2"></i>Kaydedilenler
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Content -->
+                <div class="profile-content-section">
+                    <div class="container-fluid p-4">
+                        <!-- Posts Content -->
+                        <div id="postsContent" class="profile-content">
+                            <!-- Business Account Products Tab (Hidden by default) -->
+                            <div id="productsTab" class="d-none">
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <h5 class="mb-0 fw-bold">Ürünlerim</h5>
+                                    <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#createProductModal">
+                                        <i class="bi bi-plus-circle me-2"></i>Ürün Ekle
+                                    </button>
+                                </div>
+                                <div class="text-center py-5">
+                                    <div class="mb-4">
+                                        <i class="bi bi-box display-1 text-muted"></i>
+                                    </div>
+                                    <h5 class="text-muted mb-3">Henüz ürününüz yok</h5>
+                                    <p class="text-muted mb-4">İlk ürününüzü ekleyerek başlayın!</p>
+                                    <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#createProductModal">
+                                        <i class="bi bi-plus-circle me-2"></i>İlk Ürünü Ekle
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center py-5">
+                                <div class="mb-4">
+                                    <i class="bi bi-plus-circle display-1 text-muted"></i>
+                                </div>
+                                <h5 class="text-muted mb-3">Henüz gönderin yok</h5>
+                                <p class="text-muted mb-4">İlk gönderinizi paylaşarak başlayın!</p>
+                                <a href="index.html#createPost" class="btn btn-warning">
+                                    <i class="bi bi-plus-circle me-2"></i>İlk Paylaşımı Yap
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Reposts Content -->
+                        <div id="repostsContent" class="profile-content d-none">
+                            <div class="text-center py-5">
+                                <div class="mb-4">
+                                    <i class="bi bi-arrow-repeat display-1 text-muted"></i>
+                                </div>
+                                <h5 class="text-muted mb-3">Henüz repost yapmadınız</h5>
+                                <p class="text-muted mb-4">Beğendiğiniz gönderileri repost ederek paylaşın!</p>
+                                <a href="explore.html" class="btn btn-warning">
+                                    <i class="bi bi-compass me-2"></i>Keşfetmeye Başla
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Collections Content -->
+                        <div id="collectionsContent" class="profile-content d-none">
+                            <div class="text-center py-5">
+                                <div class="mb-4">
+                                    <i class="bi bi-collection display-1 text-muted"></i>
+                                </div>
+                                <h5 class="text-muted mb-3">Henüz koleksiyonunuz yok</h5>
+                                <p class="text-muted mb-4">Ürünlerinizi organize etmek için koleksiyon oluşturun!</p>
+                                <a href="collections.html" class="btn btn-warning">
+                                    <i class="bi bi-plus-circle me-2"></i>Koleksiyon Oluştur
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Saved Content -->
+                        <div id="savedContent" class="profile-content d-none">
+                            <div class="text-center py-5">
+                                <div class="mb-4">
+                                    <i class="bi bi-heart display-1 text-muted"></i>
+                                </div>
+                                <h5 class="text-muted mb-3">Henüz kayıtlı ürününüz yok</h5>
+                                <p class="text-muted mb-4">Beğendiğiniz ürünleri kaydetmeye başlayın!</p>
+                                <a href="explore.html" class="btn btn-warning">
+                                    <i class="bi bi-search me-2"></i>Ürün Keşfet
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Products Content (Business Account Only) -->
+                        <div id="productsContent" class="profile-content d-none">
+                            <div class="text-center py-5">
+                                <div class="mb-4">
+                                    <i class="bi bi-heart display-1 text-muted"></i>
+                                </div>
+                                <h5 class="text-muted mb-3">Henüz kayıtlı ürününüz yok</h5>
+                                <p class="text-muted mb-4">Beğendiğiniz ürünleri kaydetmeye başlayın!</p>
+                                <a href="explore.html" class="btn btn-warning">
+                                    <i class="bi bi-search me-2"></i>Ürün Keşfet
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-3 col-md-3 right-sidebar">
+                <div class="container-fluid p-4">
+                    <div class="card suggestion-card">
+                        <div class="card-header bg-white border-0">
+                            <h6 class="mb-0 fw-bold">Profil İstatistikleri</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted">Profil görüntüleme</span>
+                                <strong>2.4K</strong>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted">Toplam beğeniler</span>
+                                <strong>1.8K</strong>
+                            </div>
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="text-muted">Yeni Takipçi</span>
+                                <strong>📈122</strong>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <span class="text-muted">Kazanılan Rozetler</span>
+                                <strong>🛍️✨</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Business Account Application Modal -->
+    <div class="modal fade" id="businessAccountModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h5 class="modal-title mb-1">Profesyonel Hesaba Geçiş</h5>
+                        <p class="text-muted small mb-0">Ürünlerinizi daha geniş bir kitleye ulaştırmak için profesyonel hesaba geçiş yapın.</p>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="businessAccountForm">
+                        <div class="mb-3">
+                            <label for="businessName" class="form-label">İşletme adınız</label>
+                            <input type="text" class="form-control" id="businessName" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="businessEmail" class="form-label">İşletme e-posta adresiniz</label>
+                            <input type="email" class="form-control" id="businessEmail" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="businessPhone" class="form-label">İşletme telefon numaranız</label>
+                            <input type="tel" class="form-control" id="businessPhone" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="businessWebsite" class="form-label">İşletme web siteniz</label>
+                            <input type="url" class="form-control" id="businessWebsite" placeholder="https://example.com">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="taxNumber" class="form-label">Vergi numaranız</label>
+                            <input type="text" class="form-control" id="taxNumber" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="taxOffice" class="form-label">Vergi daireniz</label>
+                            <input type="text" class="form-control" id="taxOffice" required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                <label class="form-check-label" for="agreeTerms">
+                                    <a href="#" class="text-decoration-none">Kullanım koşullarını</a> ve <a href="#" class="text-decoration-none">gizlilik politikasını</a> kabul ediyorum
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="alert alert-info">
+                            <i class="bi bi-info-circle me-2"></i>
+                            <strong>Başvurunuz incelendikten sonra</strong> 2-3 iş günü içinde e-posta ile bilgilendirileceksiniz.
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">İptal</button>
+                    <button type="button" class="btn btn-warning" id="submitBusinessApplication">Başvur</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Create Product Modal (Business Account Only) -->
+    <div class="modal fade" id="createProductModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Yeni Ürün Ekle</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="createProductForm">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="productName" class="form-label">Ürün Adı</label>
+                                    <input type="text" class="form-control" id="productName" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="productCategory" class="form-label">Kategori</label>
+                                    <select class="form-select" id="productCategory" required>
+                                        <option value="">Kategori Seçin</option>
+                                        <option value="elektronik">Elektronik</option>
+                                        <option value="moda">Moda</option>
+                                        <option value="ev-yasam">Ev & Yaşam</option>
+                                        <option value="spor-outdoor">Spor & Outdoor</option>
+                                        <option value="kitap-muzik">Kitap & Müzik</option>
+                                        <option value="otomotiv">Otomotiv</option>
+                                        <option value="saglik-guzellik">Sağlık & Güzellik</option>
+                                        <option value="bebek-cocuk">Bebek & Çocuk</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="productPrice" class="form-label">Fiyat</label>
+                                    <div class="input-group">
+                                        <input type="number" class="form-control" id="productPrice" step="0.01" required>
+                                        <span class="input-group-text">₺</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="productBrand" class="form-label">Marka</label>
+                                    <input type="text" class="form-control" id="productBrand">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="productDescription" class="form-label">Ürün Açıklaması</label>
+                            <textarea class="form-control" id="productDescription" rows="4" required></textarea>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="productImages" class="form-label">Ürün Görselleri</label>
+                            <input type="file" class="form-control" id="productImages" multiple accept="image/*">
+                            <div class="form-text">En fazla 5 görsel yükleyebilirsiniz.</div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="productUrl" class="form-label">Ürün Linki (İsteğe Bağlı)</label>
+                            <input type="url" class="form-control" id="productUrl" placeholder="https://example.com/product">
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="productFeature1" class="form-label">Özellik 1</label>
+                                    <input type="text" class="form-control" id="productFeature1" placeholder="Örn: Ücretsiz kargo">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="productFeature2" class="form-label">Özellik 2</label>
+                                    <input type="text" class="form-control" id="productFeature2" placeholder="Örn: 2 yıl garanti">
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">İptal</button>
+                    <button type="button" class="btn btn-warning" id="saveProduct">Ürünü Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Profile Modal -->
+    <div class="modal fade" id="editProfileModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Profili Düzenle</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="editProfileForm">
+                        <!-- Profile Photo Section -->
+                        <div class="text-center mb-4">
+                            <div class="position-relative d-inline-block">
+                                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=120&h=120&fit=crop" 
+                                     alt="Profile" class="rounded-circle" width="120" height="120" id="profilePhotoPreview">
+                                <button type="button" class="btn btn-warning btn-sm position-absolute bottom-0 end-0 rounded-circle" 
+                                        style="width: 35px; height: 35px;" onclick="document.getElementById('profilePhotoInput').click()">
+                                    <i class="bi bi-camera"></i>
+                                </button>
+                                <input type="file" id="profilePhotoInput" class="d-none" accept="image/*">
+                            </div>
+                            <p class="text-muted small mt-2">Profil fotoğrafını değiştirmek için kameraya tıklayın</p>
+                        </div>
+
+                        <!-- Cover Photo Section -->
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">Kapak Fotoğrafı</label>
+                            <div class="position-relative">
+                                <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=400&h=120&fit=crop" 
+                                     alt="Cover" class="w-100 rounded" style="height: 120px; object-fit: cover;" id="coverPhotoPreview">
+                                <button type="button" class="btn btn-warning btn-sm position-absolute top-50 start-50 translate-middle"
+                                        onclick="document.getElementById('coverPhotoInput').click()">
+                                    <i class="bi bi-camera me-1"></i>Değiştir
+                                </button>
+                                <input type="file" id="coverPhotoInput" class="d-none" accept="image/*">
+                            </div>
+                        </div>
+
+                        <!-- Basic Info -->
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="fullName" class="form-label fw-bold">Ad Soyad</label>
+                                <input type="text" class="form-control" id="fullName" value="abdullah balkıçı">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="username" class="form-label fw-bold">Kullanıcı Adı</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">@</span>
+                                    <input type="text" class="form-control" id="username" value="admin">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bio -->
+                        <div class="mb-3">
+                            <label for="bio" class="form-label fw-bold">Biyografi</label>
+                            <textarea class="form-control" id="bio" rows="3" maxlength="160">Teknoloji tutkunu, ürün incelemecisi ve alışveriş rehberi. En iyi ürünleri keşfetmek ve paylaşmak için buradayım! 🛍️✨</textarea>
+                            <div class="form-text">
+                                <span id="bioCharCount">124</span>/160 karakter
+                            </div>
+                        </div>
+
+                        <!-- Contact Info -->
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-bold">E-posta</label>
+                                <input type="email" class="form-control" id="email" value="admin@nextalya.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="website" class="form-label fw-bold">Website</label>
+                                <input type="url" class="form-control" id="website" placeholder="https://example.com">
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="mb-3">
+                            <label for="location" class="form-label fw-bold">Konum</label>
+                            <input type="text" class="form-control" id="location" placeholder="Şehir, Ülke">
+                        </div>
+
+                        <!-- Privacy Settings -->
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Gizlilik Ayarları</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="privateProfile">
+                                <label class="form-check-label" for="privateProfile">
+                                    Profili gizli yap (sadece takipçilerim görebilsin)
+                                </label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="hideEmail" checked>
+                                <label class="form-check-label" for="hideEmail">
+                                    E-posta adresimi gizle
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">İptal</button>
+                    <button type="button" class="btn btn-warning" id="saveProfileBtn">Değişiklikleri Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal fade" id="settingsModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Ayarlar</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="nav flex-column nav-pills" role="tablist">
+                                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#account-settings">
+                                    <i class="bi bi-person me-2"></i>Hesap
+                                </button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#privacy-settings">
+                                    <i class="bi bi-shield-lock me-2"></i>Gizlilik
+                                </button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#notification-settings">
+                                    <i class="bi bi-bell me-2"></i>Bildirimler
+                                </button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#theme-settings">
+                                    <i class="bi bi-palette me-2"></i>Tema
+                                </button>
+                                <button class="nav-link text-danger" data-bs-toggle="pill" data-bs-target="#danger-zone">
+                                    <i class="bi bi-exclamation-triangle me-2"></i>Tehlikeli Alan
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="tab-content">
+                                <!-- Account Settings -->
+                                <div class="tab-pane fade show active" id="account-settings">
+                                    <h6 class="fw-bold mb-3">Hesap Ayarları</h6>
+                                    <div class="mb-3">
+                                        <label class="form-label">Şifre Değiştir</label>
+                                        <button class="btn btn-outline-warning btn-sm d-block">Şifre Değiştir</button>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">İki Faktörlü Doğrulama</label>
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" id="twoFactorAuth">
+                                            <label class="form-check-label" for="twoFactorAuth">Etkinleştir</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Privacy Settings -->
+                                <div class="tab-pane fade" id="privacy-settings">
+                                    <h6 class="fw-bold mb-3">Gizlilik Ayarları</h6>
+                                    <div class="mb-3">
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" id="publicProfile" checked>
+                                            <label class="form-check-label" for="publicProfile">Herkese açık profil</label>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" id="showActivity" checked>
+                                            <label class="form-check-label" for="showActivity">Aktivitemi göster</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Notification Settings -->
+                                <div class="tab-pane fade" id="notification-settings">
+                                    <h6 class="fw-bold mb-3">Bildirim Ayarları</h6>
+                                    <div class="mb-3">
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" id="emailNotifications" checked>
+                                            <label class="form-check-label" for="emailNotifications">E-posta bildirimleri</label>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <div class="form-check form-switch">
+                                            <input class="form-check-input" type="checkbox" id="pushNotifications" checked>
+                                            <label class="form-check-label" for="pushNotifications">Push bildirimleri</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Theme Settings -->
+                                <div class="tab-pane fade" id="theme-settings">
+                                    <h6 class="fw-bold mb-3">Tema Ayarları</h6>
+                                    <div class="mb-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="theme" id="lightTheme" checked>
+                                            <label class="form-check-label" for="lightTheme">Açık Tema</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="theme" id="darkTheme">
+                                            <label class="form-check-label" for="darkTheme">Koyu Tema</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="theme" id="autoTheme">
+                                            <label class="form-check-label" for="autoTheme">Otomatik</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Danger Zone -->
+                                <div class="tab-pane fade" id="danger-zone">
+                                    <h6 class="fw-bold mb-3 text-danger">Tehlikeli Alan</h6>
+                                    <div class="mb-3">
+                                        <button class="btn btn-outline-danger btn-sm">Hesabı Devre Dışı Bırak</button>
+                                        <p class="text-muted small mt-1">Hesabınızı geçici olarak devre dışı bırakır</p>
+                                    </div>
+                                    <div class="mb-3">
+                                        <button class="btn btn-danger btn-sm">Hesabı Sil</button>
+                                        <p class="text-muted small mt-1">Hesabınızı kalıcı olarak siler</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                    <button type="button" class="btn btn-warning">Ayarları Kaydet</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top mt-5">
+        <div class="container">
+            <div class="row py-4">
+                <div class="col-12 text-center">
+                    <div class="footer-links mb-3">
+                        <a href="#" class="text-muted me-3 text-decoration-none">Hakkında</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Yardım</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İş Fırsatları</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Gizlilik</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">Koşul</a>
+                        <a href="#" class="text-muted me-3 text-decoration-none">İçerikler</a>
+                        <a href="#" class="text-muted text-decoration-none">Kurallar</a>
+                    </div>
+                    <small class="text-muted">© 2025 Nextalya</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/profile.js"></script>
+</body>
+</html>

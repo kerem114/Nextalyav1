@@ -1,0 +1,158 @@
+/* NEXTALYA Home (index) page specific styles */
+
+/* Flash Products Section */
+.flash-products-section {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+    border-radius: 20px;
+    padding: 2rem;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.flash-products-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="flashPattern" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23flashPattern)"/></svg>');
+    pointer-events: none;
+}
+
+.flash-products-section h5,
+.flash-products-section .text-muted {
+    color: white !important;
+}
+
+.countdown-timer {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    backdrop-filter: blur(10px);
+}
+
+.countdown-digit {
+    font-weight: 700;
+    font-size: 1rem;
+    min-width: 32px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.flash-product-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 2;
+}
+
+.flash-product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Trend Search Items */
+.trend-search-item {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.trend-search-item:hover {
+    background-color: var(--hover-color);
+}
+
+/* Price Range Checkboxes */
+.form-check-input:checked {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.form-check-label {
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Top Reviewers */
+.suggestion-card .btn-sm {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.75rem;
+}
+
+/* Flash Products */
+.flash-products-section .product-card {
+  position: relative;
+}
+
+.flash-products-section .product-card::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, #ffc107, #ff6b35, #ffc107);
+  border-radius: 18px;
+  z-index: -1;
+  animation: flashGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes flashGlow {
+  0% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Load More Buttons */
+#loadMorePopular, #loadMoreFlash {
+  min-width: 200px;
+  font-weight: 600;
+  border-radius: 25px;
+  padding: 12px 32px;
+}
+
+/* Section Spacing */
+.categories-section, .popular-products-section, .flash-products-section {
+  scroll-margin-top: 100px;
+}
+
+/* Flash Badge Animation */
+.badge.bg-warning {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+

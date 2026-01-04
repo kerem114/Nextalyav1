@@ -1,0 +1,113 @@
+/* NEXTALYA Search page specific styles */
+
+/* Search Page Styles */
+.search-header {
+    background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid var(--border-color);
+}
+
+.search-tabs-section {
+    background-color: white;
+    border-bottom: 1px solid var(--border-color);
+    z-index: 9;
+    padding: 12px 0;
+}
+
+.search-tab {
+    color: var(--text-muted) !important;
+    font-weight: 600;
+    border: none;
+    background: transparent;
+    border-radius: 12px;
+    padding: 12px 20px;
+    transition: all 0.2s ease;
+    margin: 0 8px;
+    display: flex;
+    align-items: center;
+}
+
+.search-tab:hover {
+    color: var(--dark-color) !important;
+    background-color: var(--hover-color);
+}
+
+.search-tab.active {
+    color: var(--primary-color) !important;
+    background-color: rgba(255, 193, 7, 0.1);
+}
+
+.search-tab .badge {
+    font-size: 0.7rem;
+    padding: 2px 6px;
+}
+
+.search-results-section {
+    min-height: 60vh;
+}
+
+.popular-search-item {
+    transition: all 0.2s ease;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.popular-search-item:hover {
+    background-color: var(--hover-color);
+}
+
+.popular-search-link {
+    display: block;
+    width: 100%;
+}
+
+.popular-search-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Search Results Animation */
+.search-results {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Search Loading */
+#searchLoading .spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Search Filters */
+.card.suggestion-card .form-select {
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.card.suggestion-card .btn {
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+/* Responsive Search */
+@media (max-width: 767.98px) {
+    .search-tab {
+        padding: 8px 12px;
+        margin: 0 4px;
+        font-size: 0.9rem;
+    }
+    
+    .search-tab i {
+        display: none;
+    }
+    
+    .search-header {
+        padding: 16px;
+    }
+    
+    .search-tabs-section {
+        position: static !important;
+    }
+}
+
+
